@@ -25,34 +25,34 @@
    "changed": "15:22 24.12.2026"
   },
   "poltava": {
-   "checked": "15:13 24.12.2026",
+   "checked": "15:23 24.12.2026",
    "via": "outage-data-ua",
    "hash": "a2d01c2f59021d55",
    "changed": "10:53 24.12.2026"
   },
   "rivne": {
-   "checked": "15:13 24.12.2026",
+   "checked": "15:23 24.12.2026",
    "via": "own",
    "hash": "ec100aa1461cfe26",
    "changed": "08:13 24.12.2026"
   },
   "frankivsk": {
-   "checked": "15:14 24.12.2026",
+   "checked": "15:24 24.12.2026",
    "via": "OE_OUTAGE_DATA",
    "hash": "c7e25e8d9e114827",
    "changed": "13:54 24.12.2026"
   },
   "mykolaiv": {
-   "checked": "15:14 24.12.2026",
+   "checked": "15:24 24.12.2026",
    "via": "outage-data-ua",
    "hash": "cb65d0069b5fa12b",
    "changed": "15:04 24.12.2026"
   },
   "vinnytsia": {
-   "checked": "15:14 24.12.2026",
+   "checked": "15:24 24.12.2026",
    "via": "Світлобот",
-   "hash": "c9e4ad66b0880712",
-   "changed": "12:44 24.12.2026"
+   "hash": "66c76b09eff661b2",
+   "changed": "15:24 24.12.2026"
   },
   "zakarpattia": {
    "checked": "15:15 24.12.2026",
@@ -134,7 +134,10 @@
   }
  },
  "stale": [],
- "checked": "15:22 24.12.2026",
- "ts": 1798118579,
- "log": []
+ "checked": "15:25 24.12.2026",
+ "ts": 1798118703,
+ "log": [
+  "vinnytsia: gpv-voe-vinnytsia без графіка на сьогодні",
+  "frankivsk: outage-data-ua без графіка на сьогодні"
+ ]
 }
