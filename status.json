@@ -13,25 +13,25 @@
    "changed": "08:00 24.12.2026"
   },
   "volyn": {
-   "checked": "20:22 24.12.2026",
+   "checked": "20:32 24.12.2026",
    "via": "outage-data-ua",
    "hash": "93cc662dbfeff4c5",
    "changed": "20:02 24.12.2026"
   },
   "dnipro": {
-   "checked": "20:22 24.12.2026",
+   "checked": "20:32 24.12.2026",
    "via": "own",
    "hash": "8d157df987976b65",
    "changed": "15:22 24.12.2026"
   },
   "poltava": {
-   "checked": "20:23 24.12.2026",
-   "via": "outage-data-ua",
-   "hash": "768c497916fe0f50",
-   "changed": "18:33 24.12.2026"
+   "checked": "20:33 24.12.2026",
+   "via": "OE_OUTAGE_DATA",
+   "hash": "2e1cb084314d38a8",
+   "changed": "20:33 24.12.2026"
   },
   "rivne": {
-   "checked": "20:23 24.12.2026",
+   "checked": "20:33 24.12.2026",
    "via": "own",
    "hash": "ec100aa1461cfe26",
    "changed": "08:13 24.12.2026"
@@ -115,31 +115,31 @@
    "changed": "18:39 24.12.2026"
   },
   "sumy": {
-   "checked": "20:21 24.12.2026",
+   "checked": "20:31 24.12.2026",
    "via": "outage-data-ua",
    "hash": "7ec4d27e165c6f9d",
    "changed": "18:11 24.12.2026"
   },
   "kyiv": {
-   "checked": "20:21 24.12.2026",
+   "checked": "20:31 24.12.2026",
    "via": "own",
    "hash": "7c78e213fc6cb2cb",
    "changed": "17:51 24.12.2026"
   },
   "ternopil": {
-   "checked": "20:21 24.12.2026",
+   "checked": "20:31 24.12.2026",
    "via": "own",
    "hash": "f84c540eaacd2cb5",
    "changed": "08:01 24.12.2026"
   }
  },
  "stale": [],
- "checked": "20:30 24.12.2026",
- "ts": 1798137057,
+ "checked": "20:34 24.12.2026",
+ "ts": 1798137244,
  "log": [
-  "lviv: власне джерело без графіка на сьогодні",
-  "lviv: outage-data-ua без графіка на сьогодні",
-  "lviv: OE_OUTAGE_DATA без графіка на сьогодні",
-  "lviv: Світлобот без графіка на сьогодні"
+  "rivne: власне джерело без графіка на сьогодні",
+  "rivne: outage-data-ua без графіка на сьогодні",
+  "rivne: OE_OUTAGE_DATA без графіка на сьогодні",
+  "rivne: Світлобот без графіка на сьогодні"
  ]
 }
