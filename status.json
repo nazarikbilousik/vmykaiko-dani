@@ -1,37 +1,37 @@
 {
  "regions": {
   "cherkasy": {
-   "checked": "06:00 24.12.2026",
+   "checked": "06:10 24.12.2026",
    "via": "OE_OUTAGE_DATA",
    "hash": "68cae8f3d798f286",
    "changed": "01:10 24.12.2026"
   },
   "lviv": {
-   "checked": "06:00 24.12.2026",
+   "checked": "06:10 24.12.2026",
    "via": "own",
    "hash": "41a8832e1efea516",
    "changed": "02:40 24.12.2026"
   },
   "volyn": {
-   "checked": "06:02 24.12.2026",
+   "checked": "06:12 24.12.2026",
    "via": "outage-data-ua",
    "hash": "b3cd405bc1a8ddb5",
    "changed": "01:12 24.12.2026"
   },
   "dnipro": {
-   "checked": "06:02 24.12.2026",
+   "checked": "06:12 24.12.2026",
    "via": "own",
    "hash": "4f8c8ccee896fa89",
    "changed": "01:12 24.12.2026"
   },
   "poltava": {
-   "checked": "06:03 24.12.2026",
+   "checked": "06:13 24.12.2026",
    "via": "outage-data-ua",
-   "hash": "108683e4346e7c25",
-   "changed": "01:13 24.12.2026"
+   "hash": "386b8b99a0b065d2",
+   "changed": "06:13 24.12.2026"
   },
   "rivne": {
-   "checked": "06:03 24.12.2026",
+   "checked": "06:13 24.12.2026",
    "via": "own",
    "hash": "5d2ee8ae797b3210",
    "changed": "02:33 24.12.2026"
@@ -103,40 +103,43 @@
    "changed": "06:08 24.12.2026"
   },
   "kirovohrad": {
-   "checked": "05:59 24.12.2026",
+   "checked": "06:09 24.12.2026",
    "via": "outage-data-ua",
    "hash": "83804c34a666d703",
    "changed": "01:19 24.12.2026"
   },
   "zaporizhzhia": {
-   "checked": "05:59 24.12.2026",
+   "checked": "06:09 24.12.2026",
    "via": "outage-data-ua",
    "hash": "e9341ec4961bcf30",
    "changed": "03:49 24.12.2026"
   },
   "sumy": {
-   "checked": "06:01 24.12.2026",
+   "checked": "06:11 24.12.2026",
    "via": "outage-data-ua",
    "hash": "c5cec08167b7b497",
    "changed": "01:21 24.12.2026"
   },
   "kyiv": {
-   "checked": "06:01 24.12.2026",
+   "checked": "06:11 24.12.2026",
    "via": "own",
    "hash": "edaf512924711040",
    "changed": "01:21 24.12.2026"
   },
   "ternopil": {
-   "checked": "06:01 24.12.2026",
+   "checked": "06:11 24.12.2026",
    "via": "own",
    "hash": "68462e672d18e8fc",
    "changed": "02:41 24.12.2026"
   }
  },
  "stale": [],
- "checked": "06:08 24.12.2026",
- "ts": 1798085336,
+ "checked": "06:14 24.12.2026",
+ "ts": 1798085682,
  "log": [
-  "chernihiv: outage-data-ua без графіка на сьогодні"
+  "rivne: власне джерело: HTTP 522",
+  "rivne: outage-data-ua без графіка на сьогодні",
+  "rivne: OE_OUTAGE_DATA без графіка на сьогодні",
+  "rivne: Світлобот без графіка на сьогодні"
  ]
 }
