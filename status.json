@@ -55,52 +55,52 @@
    "changed": "09:04 24.12.2026"
   },
   "zakarpattia": {
-   "checked": "11:25 24.12.2026",
+   "checked": "11:35 24.12.2026",
    "via": "own",
    "hash": "f2cef400aecf63ee",
    "changed": "08:05 24.12.2026"
   },
   "kyivobl": {
-   "checked": "11:25 24.12.2026",
+   "checked": "11:35 24.12.2026",
    "via": "outage-data-ua",
    "hash": "cafd3059ef96f2b8",
    "changed": "11:15 24.12.2026"
   },
   "chernivtsi": {
-   "checked": "11:26 24.12.2026",
+   "checked": "11:36 24.12.2026",
    "via": "own",
    "hash": "110b3e8e7f3321c1",
    "changed": "08:06 24.12.2026"
   },
   "odesa": {
-   "checked": "11:26 24.12.2026",
+   "checked": "11:36 24.12.2026",
    "via": "outage-data-ua",
    "hash": "bc7bbd5e809e8147",
    "changed": "08:06 24.12.2026"
   },
   "khmelnytskyi": {
-   "checked": "11:27 24.12.2026",
+   "checked": "11:37 24.12.2026",
    "via": "OE_OUTAGE_DATA",
    "hash": "38b5b39478c2c845",
    "changed": "02:37 24.12.2026"
   },
   "kharkiv": {
-   "checked": "11:27 24.12.2026",
+   "checked": "11:37 24.12.2026",
    "via": "OE_OUTAGE_DATA",
    "hash": "25e6b84d7bdf4854",
    "changed": "01:17 24.12.2026"
   },
   "chernihiv": {
-   "checked": "11:28 24.12.2026",
+   "checked": "11:38 24.12.2026",
    "via": "OE_OUTAGE_DATA",
    "hash": "9457309827ec2802",
    "changed": "01:18 24.12.2026"
   },
   "zhytomyr": {
-   "checked": "11:28 24.12.2026",
+   "checked": "11:38 24.12.2026",
    "via": "outage-data-ua",
-   "hash": "49b0c6a900d837be",
-   "changed": "11:08 24.12.2026"
+   "hash": "e4c58d4351055fad",
+   "changed": "11:38 24.12.2026"
   },
   "kirovohrad": {
    "checked": "11:29 24.12.2026",
@@ -134,10 +134,9 @@
   }
  },
  "stale": [],
- "checked": "11:34 24.12.2026",
- "ts": 1798104898,
+ "checked": "11:38 24.12.2026",
+ "ts": 1798105138,
  "log": [
-  "vinnytsia: gpv-voe-vinnytsia без графіка на сьогодні",
-  "frankivsk: outage-data-ua без графіка на сьогодні"
+  "chernihiv: outage-data-ua без графіка на сьогодні"
  ]
 }
