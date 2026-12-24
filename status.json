@@ -1,37 +1,37 @@
 {
  "regions": {
   "cherkasy": {
-   "checked": "23:10 24.12.2026",
+   "checked": "23:20 24.12.2026",
    "via": "OE_OUTAGE_DATA",
    "hash": "1650e510f50ba6b9",
    "changed": "20:30 24.12.2026"
   },
   "lviv": {
-   "checked": "23:10 24.12.2026",
+   "checked": "23:20 24.12.2026",
    "via": "own",
    "hash": "5967aa3730045721",
    "changed": "08:00 24.12.2026"
   },
   "volyn": {
-   "checked": "23:12 24.12.2026",
+   "checked": "23:22 24.12.2026",
    "via": "outage-data-ua",
    "hash": "93cc662dbfeff4c5",
    "changed": "20:02 24.12.2026"
   },
   "dnipro": {
-   "checked": "23:12 24.12.2026",
+   "checked": "23:22 24.12.2026",
    "via": "own",
    "hash": "42e8763516db5bd8",
    "changed": "22:42 24.12.2026"
   },
   "poltava": {
-   "checked": "23:13 24.12.2026",
+   "checked": "23:23 24.12.2026",
    "via": "outage-data-ua",
-   "hash": "2c9ba9bce039ce00",
-   "changed": "20:43 24.12.2026"
+   "hash": "34f3ec3be763ffd3",
+   "changed": "23:23 24.12.2026"
   },
   "rivne": {
-   "checked": "23:13 24.12.2026",
+   "checked": "23:23 24.12.2026",
    "via": "own",
    "hash": "ec100aa1461cfe26",
    "changed": "08:13 24.12.2026"
@@ -115,26 +115,31 @@
    "changed": "23:19 24.12.2026"
   },
   "sumy": {
-   "checked": "23:11 24.12.2026",
+   "checked": "23:21 24.12.2026",
    "via": "outage-data-ua",
    "hash": "95e6af90c2698ec2",
    "changed": "20:41 24.12.2026"
   },
   "kyiv": {
-   "checked": "23:11 24.12.2026",
+   "checked": "23:21 24.12.2026",
    "via": "own",
    "hash": "7c78e213fc6cb2cb",
    "changed": "17:51 24.12.2026"
   },
   "ternopil": {
-   "checked": "23:11 24.12.2026",
+   "checked": "23:21 24.12.2026",
    "via": "own",
    "hash": "f84c540eaacd2cb5",
    "changed": "08:01 24.12.2026"
   }
  },
  "stale": [],
- "checked": "23:19 24.12.2026",
- "ts": 1798147196,
- "log": []
+ "checked": "23:24 24.12.2026",
+ "ts": 1798147481,
+ "log": [
+  "rivne: власне джерело без графіка на сьогодні",
+  "rivne: outage-data-ua без графіка на сьогодні",
+  "rivne: OE_OUTAGE_DATA без графіка на сьогодні",
+  "rivne: Світлобот без графіка на сьогодні"
+ ]
 }
