@@ -37,19 +37,19 @@
    "changed": "08:13 24.12.2026"
   },
   "frankivsk": {
-   "checked": "18:24 24.12.2026",
+   "checked": "18:34 24.12.2026",
    "via": "OE_OUTAGE_DATA",
    "hash": "c7e25e8d9e114827",
    "changed": "13:54 24.12.2026"
   },
   "mykolaiv": {
-   "checked": "18:24 24.12.2026",
-   "via": "outage-data-ua",
-   "hash": "cb65d0069b5fa12b",
-   "changed": "15:04 24.12.2026"
+   "checked": "18:34 24.12.2026",
+   "via": "Світлобот",
+   "hash": "a6768732579af95e",
+   "changed": "18:34 24.12.2026"
   },
   "vinnytsia": {
-   "checked": "18:24 24.12.2026",
+   "checked": "18:34 24.12.2026",
    "via": "Світлобот",
    "hash": "9c31050e90136016",
    "changed": "17:44 24.12.2026"
@@ -134,12 +134,11 @@
   }
  },
  "stale": [],
- "checked": "18:34 24.12.2026",
- "ts": 1798130085,
+ "checked": "18:35 24.12.2026",
+ "ts": 1798130112,
  "log": [
-  "rivne: власне джерело: HTTP 522",
-  "rivne: outage-data-ua без графіка на сьогодні",
-  "rivne: OE_OUTAGE_DATA без графіка на сьогодні",
-  "rivne: Світлобот без графіка на сьогодні"
+  "vinnytsia: gpv-voe-vinnytsia без графіка на сьогодні",
+  "frankivsk: outage-data-ua без графіка на сьогодні",
+  "mykolaiv: outage-data-ua: HTTP 429"
  ]
 }
