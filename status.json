@@ -13,13 +13,13 @@
    "changed": "08:00 24.12.2026"
   },
   "volyn": {
-   "checked": "19:52 24.12.2026",
+   "checked": "20:02 24.12.2026",
    "via": "outage-data-ua",
-   "hash": "b3cd405bc1a8ddb5",
-   "changed": "01:12 24.12.2026"
+   "hash": "93cc662dbfeff4c5",
+   "changed": "20:02 24.12.2026"
   },
   "dnipro": {
-   "checked": "19:52 24.12.2026",
+   "checked": "20:02 24.12.2026",
    "via": "own",
    "hash": "8d157df987976b65",
    "changed": "15:22 24.12.2026"
@@ -115,31 +115,26 @@
    "changed": "18:39 24.12.2026"
   },
   "sumy": {
-   "checked": "19:51 24.12.2026",
+   "checked": "20:01 24.12.2026",
    "via": "outage-data-ua",
    "hash": "7ec4d27e165c6f9d",
    "changed": "18:11 24.12.2026"
   },
   "kyiv": {
-   "checked": "19:51 24.12.2026",
+   "checked": "20:01 24.12.2026",
    "via": "own",
    "hash": "7c78e213fc6cb2cb",
    "changed": "17:51 24.12.2026"
   },
   "ternopil": {
-   "checked": "19:51 24.12.2026",
+   "checked": "20:01 24.12.2026",
    "via": "own",
    "hash": "f84c540eaacd2cb5",
    "changed": "08:01 24.12.2026"
   }
  },
  "stale": [],
- "checked": "20:00 24.12.2026",
- "ts": 1798135259,
- "log": [
-  "lviv: власне джерело без графіка на сьогодні",
-  "lviv: outage-data-ua без графіка на сьогодні",
-  "lviv: OE_OUTAGE_DATA без графіка на сьогодні",
-  "lviv: Світлобот без графіка на сьогодні"
- ]
+ "checked": "20:02 24.12.2026",
+ "ts": 1798135377,
+ "log": []
 }
