@@ -67,16 +67,16 @@
    "changed": "00:05 25.12.2026"
   },
   "chernivtsi": {
-   "checked": "23:56 24.12.2026",
+   "checked": "00:06 25.12.2026",
    "via": "own",
-   "hash": "110b3e8e7f3321c1",
-   "changed": "08:06 24.12.2026"
+   "hash": "06a1328ba6dd4eda",
+   "changed": "00:06 25.12.2026"
   },
   "odesa": {
-   "checked": "23:56 24.12.2026",
+   "checked": "00:06 25.12.2026",
    "via": "outage-data-ua",
-   "hash": "242865b5f1c1c069",
-   "changed": "21:46 24.12.2026"
+   "hash": "8f5d5552f58bae64",
+   "changed": "00:06 25.12.2026"
   },
   "khmelnytskyi": {
    "checked": "23:57 24.12.2026",
@@ -134,11 +134,10 @@
   }
  },
  "stale": [],
- "checked": "00:05 25.12.2026",
- "ts": 1798149959,
+ "checked": "00:06 25.12.2026",
+ "ts": 1798150017,
  "log": [
-  "zakarpattia: outage-data-ua без графіка на сьогодні",
-  "zakarpattia: OE_OUTAGE_DATA без графіка на сьогодні",
-  "zakarpattia: Світлобот без графіка на сьогодні"
+  "chernivtsi: outage-data-ua без графіка на сьогодні",
+  "chernivtsi: Світлобот без графіка на сьогодні"
  ]
 }
