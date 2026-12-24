@@ -1,13 +1,13 @@
 {
  "regions": {
   "cherkasy": {
-   "checked": "10:40 24.12.2026",
+   "checked": "10:50 24.12.2026",
    "via": "OE_OUTAGE_DATA",
    "hash": "68cae8f3d798f286",
    "changed": "01:10 24.12.2026"
   },
   "lviv": {
-   "checked": "10:40 24.12.2026",
+   "checked": "10:50 24.12.2026",
    "via": "own",
    "hash": "5967aa3730045721",
    "changed": "08:00 24.12.2026"
@@ -103,40 +103,42 @@
    "changed": "10:48 24.12.2026"
   },
   "kirovohrad": {
-   "checked": "10:39 24.12.2026",
+   "checked": "10:49 24.12.2026",
    "via": "outage-data-ua",
    "hash": "22c445bf6b88a249",
    "changed": "07:59 24.12.2026"
   },
   "zaporizhzhia": {
-   "checked": "10:39 24.12.2026",
+   "checked": "10:49 24.12.2026",
    "via": "outage-data-ua",
    "hash": "a5ebe87cf60cc861",
    "changed": "10:19 24.12.2026"
   },
   "sumy": {
-   "checked": "10:41 24.12.2026",
+   "checked": "10:51 24.12.2026",
    "via": "outage-data-ua",
-   "hash": "ac3ac9889ac8c0da",
-   "changed": "07:41 24.12.2026"
+   "hash": "6136fcd7e2e65e64",
+   "changed": "10:51 24.12.2026"
   },
   "kyiv": {
-   "checked": "10:41 24.12.2026",
+   "checked": "10:51 24.12.2026",
    "via": "own",
    "hash": "edaf512924711040",
    "changed": "01:21 24.12.2026"
   },
   "ternopil": {
-   "checked": "10:41 24.12.2026",
+   "checked": "10:51 24.12.2026",
    "via": "own",
    "hash": "f84c540eaacd2cb5",
    "changed": "08:01 24.12.2026"
   }
  },
  "stale": [],
- "checked": "10:48 24.12.2026",
- "ts": 1798102136,
+ "checked": "10:51 24.12.2026",
+ "ts": 1798102319,
  "log": [
-  "chernihiv: outage-data-ua без графіка на сьогодні"
+  "ternopil: outage-data-ua без графіка на сьогодні",
+  "ternopil: OE_OUTAGE_DATA без графіка на сьогодні",
+  "ternopil: Світлобот без графіка на сьогодні"
  ]
 }
