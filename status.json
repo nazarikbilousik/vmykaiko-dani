@@ -1,13 +1,13 @@
 {
  "regions": {
   "cherkasy": {
-   "checked": "06:50 24.12.2026",
+   "checked": "07:00 24.12.2026",
    "via": "OE_OUTAGE_DATA",
    "hash": "68cae8f3d798f286",
    "changed": "01:10 24.12.2026"
   },
   "lviv": {
-   "checked": "06:50 24.12.2026",
+   "checked": "07:00 24.12.2026",
    "via": "own",
    "hash": "41a8832e1efea516",
    "changed": "02:40 24.12.2026"
@@ -103,13 +103,13 @@
    "changed": "06:58 24.12.2026"
   },
   "kirovohrad": {
-   "checked": "06:49 24.12.2026",
+   "checked": "06:59 24.12.2026",
    "via": "outage-data-ua",
    "hash": "83804c34a666d703",
    "changed": "01:19 24.12.2026"
   },
   "zaporizhzhia": {
-   "checked": "06:49 24.12.2026",
+   "checked": "06:59 24.12.2026",
    "via": "outage-data-ua",
    "hash": "e9341ec4961bcf30",
    "changed": "03:49 24.12.2026"
@@ -134,9 +134,12 @@
   }
  },
  "stale": [],
- "checked": "06:58 24.12.2026",
- "ts": 1798088335,
+ "checked": "07:00 24.12.2026",
+ "ts": 1798088459,
  "log": [
-  "chernihiv: outage-data-ua без графіка на сьогодні"
+  "lviv: власне джерело без графіка на сьогодні",
+  "lviv: outage-data-ua без графіка на сьогодні",
+  "lviv: OE_OUTAGE_DATA без графіка на сьогодні",
+  "lviv: Світлобот без графіка на сьогодні"
  ]
 }
