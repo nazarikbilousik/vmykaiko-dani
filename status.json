@@ -79,16 +79,16 @@
    "changed": "00:06 25.12.2026"
   },
   "khmelnytskyi": {
-   "checked": "23:57 24.12.2026",
-   "via": "OE_OUTAGE_DATA",
-   "hash": "64ba54256e927ec0",
-   "changed": "20:27 24.12.2026"
+   "checked": "00:07 25.12.2026",
+   "via": "own",
+   "hash": "2f162c9a6e98da4e",
+   "changed": "00:07 25.12.2026"
   },
   "kharkiv": {
-   "checked": "23:57 24.12.2026",
+   "checked": "00:07 25.12.2026",
    "via": "OE_OUTAGE_DATA",
-   "hash": "63b3f0e7886289af",
-   "changed": "20:47 24.12.2026"
+   "hash": "6e47b5c07c6dabb2",
+   "changed": "00:07 25.12.2026"
   },
   "chernihiv": {
    "checked": "23:58 24.12.2026",
@@ -134,10 +134,11 @@
   }
  },
  "stale": [],
- "checked": "00:06 25.12.2026",
- "ts": 1798150017,
+ "checked": "00:08 25.12.2026",
+ "ts": 1798150080,
  "log": [
-  "chernivtsi: outage-data-ua без графіка на сьогодні",
-  "chernivtsi: Світлобот без графіка на сьогодні"
+  "khmelnytskyi: outage-data-ua без графіка на сьогодні",
+  "khmelnytskyi: OE_OUTAGE_DATA без графіка на сьогодні",
+  "khmelnytskyi: Світлобот без графіка на сьогодні"
  ]
 }
