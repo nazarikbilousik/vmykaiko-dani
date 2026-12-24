@@ -4,7 +4,7 @@
  "demo": false,
  "days": [
   {
-   "date": "24.12.2026",
+   "date": "25.12.2026",
    "asOf": "17:39 24.12.2026",
    "status": "EmergencyShutdowns",
    "groups": {
@@ -71,7 +71,7 @@
    }
   },
   {
-   "date": "25.12.2026",
+   "date": "26.12.2026",
    "asOf": "17:39 24.12.2026",
    "status": "EmergencyShutdowns",
    "groups": {
@@ -138,5 +138,5 @@
    }
   }
  ],
- "updated": "17:51 24.12.2026"
+ "updated": "00:01 25.12.2026"
 }

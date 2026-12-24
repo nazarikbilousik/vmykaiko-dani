@@ -115,32 +115,30 @@
    "changed": "23:29 24.12.2026"
   },
   "sumy": {
-   "checked": "23:51 24.12.2026",
+   "checked": "00:01 25.12.2026",
    "via": "outage-data-ua",
-   "hash": "95e6af90c2698ec2",
-   "changed": "20:41 24.12.2026"
+   "hash": "a9f18505cec839a4",
+   "changed": "00:01 25.12.2026"
   },
   "kyiv": {
-   "checked": "23:51 24.12.2026",
+   "checked": "00:01 25.12.2026",
    "via": "own",
-   "hash": "7c78e213fc6cb2cb",
-   "changed": "17:51 24.12.2026"
+   "hash": "8b672f1fd3bf8719",
+   "changed": "00:01 25.12.2026"
   },
   "ternopil": {
-   "checked": "23:51 24.12.2026",
+   "checked": "00:01 25.12.2026",
    "via": "own",
-   "hash": "f84c540eaacd2cb5",
-   "changed": "08:01 24.12.2026"
+   "hash": "6f74ea35195e945a",
+   "changed": "00:01 25.12.2026"
   }
  },
  "stale": [],
- "checked": "00:00 25.12.2026",
- "ts": 1798149658,
+ "checked": "00:01 25.12.2026",
+ "ts": 1798149719,
  "log": [
-  "lviv: власне джерело без графіка на сьогодні",
-  "lviv: outage-data-ua без графіка на сьогодні",
-  "lviv: OE_OUTAGE_DATA без графіка на сьогодні",
-  "lviv: Світлобот без графіка на сьогодні",
-  "cherkasy: outage-data-ua без графіка на сьогодні"
+  "ternopil: outage-data-ua без графіка на сьогодні",
+  "ternopil: OE_OUTAGE_DATA без графіка на сьогодні",
+  "ternopil: Світлобот без графіка на сьогодні"
  ]
 }
