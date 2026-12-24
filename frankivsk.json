@@ -1,12 +1,12 @@
 {
  "city": "frankivsk",
  "source": "Прикарпаттяобленерго",
+ "via": "OE_OUTAGE_DATA",
  "demo": false,
  "days": [
   {
    "date": "25.12.2026",
-   "asOf": null,
-   "status": "Waiting",
+   "asOf": "00:01 25.12.2026",
    "groups": {
     "1.1": [],
     "1.2": [],
@@ -23,5 +23,5 @@
    }
   }
  ],
- "updated": "00:04 25.12.2026"
+ "updated": "00:14 25.12.2026"
 }
