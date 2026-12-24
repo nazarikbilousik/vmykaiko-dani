@@ -13,55 +13,55 @@
    "changed": "08:00 24.12.2026"
   },
   "volyn": {
-   "checked": "07:52 24.12.2026",
+   "checked": "08:02 24.12.2026",
    "via": "outage-data-ua",
    "hash": "b3cd405bc1a8ddb5",
    "changed": "01:12 24.12.2026"
   },
   "dnipro": {
-   "checked": "07:52 24.12.2026",
+   "checked": "08:02 24.12.2026",
    "via": "own",
    "hash": "4f8c8ccee896fa89",
    "changed": "01:12 24.12.2026"
   },
   "poltava": {
-   "checked": "07:53 24.12.2026",
+   "checked": "08:03 24.12.2026",
    "via": "outage-data-ua",
    "hash": "8a43ead5453b1a30",
    "changed": "06:33 24.12.2026"
   },
   "rivne": {
-   "checked": "07:53 24.12.2026",
+   "checked": "08:03 24.12.2026",
    "via": "own",
    "hash": "5d2ee8ae797b3210",
    "changed": "02:33 24.12.2026"
   },
   "frankivsk": {
-   "checked": "07:54 24.12.2026",
+   "checked": "08:04 24.12.2026",
    "via": "OE_OUTAGE_DATA",
    "hash": "70c96f2b9752a1a0",
    "changed": "01:14 24.12.2026"
   },
   "mykolaiv": {
-   "checked": "07:54 24.12.2026",
+   "checked": "08:04 24.12.2026",
    "via": "outage-data-ua",
    "hash": "e9f3ef0a2d15a72f",
    "changed": "07:44 24.12.2026"
   },
   "vinnytsia": {
-   "checked": "07:54 24.12.2026",
+   "checked": "08:04 24.12.2026",
    "via": "Світлобот",
    "hash": "3295009781ac4a9b",
    "changed": "06:44 24.12.2026"
   },
   "zakarpattia": {
-   "checked": "07:55 24.12.2026",
+   "checked": "08:05 24.12.2026",
    "via": "own",
-   "hash": "f3785fcd0e3e7c9b",
-   "changed": "02:35 24.12.2026"
+   "hash": "f2cef400aecf63ee",
+   "changed": "08:05 24.12.2026"
   },
   "kyivobl": {
-   "checked": "07:55 24.12.2026",
+   "checked": "08:05 24.12.2026",
    "via": "outage-data-ua",
    "hash": "c1c60a3c070efc58",
    "changed": "01:15 24.12.2026"
@@ -134,11 +134,11 @@
   }
  },
  "stale": [],
- "checked": "08:01 24.12.2026",
- "ts": 1798092118,
+ "checked": "08:05 24.12.2026",
+ "ts": 1798092358,
  "log": [
-  "ternopil: outage-data-ua без графіка на сьогодні",
-  "ternopil: OE_OUTAGE_DATA без графіка на сьогодні",
-  "ternopil: Світлобот без графіка на сьогодні"
+  "zakarpattia: outage-data-ua без графіка на сьогодні",
+  "zakarpattia: OE_OUTAGE_DATA без графіка на сьогодні",
+  "zakarpattia: Світлобот без графіка на сьогодні"
  ]
 }
