@@ -103,16 +103,16 @@
    "changed": "17:38 24.12.2026"
   },
   "kirovohrad": {
-   "checked": "17:29 24.12.2026",
+   "checked": "17:39 24.12.2026",
    "via": "outage-data-ua",
    "hash": "22c445bf6b88a249",
    "changed": "07:59 24.12.2026"
   },
   "zaporizhzhia": {
-   "checked": "17:29 24.12.2026",
+   "checked": "17:39 24.12.2026",
    "via": "outage-data-ua",
-   "hash": "b5f9e68700e6ae70",
-   "changed": "14:59 24.12.2026"
+   "hash": "2dafbf96815646a7",
+   "changed": "17:39 24.12.2026"
   },
   "sumy": {
    "checked": "17:31 24.12.2026",
@@ -134,9 +134,7 @@
   }
  },
  "stale": [],
- "checked": "17:38 24.12.2026",
- "ts": 1798126737,
- "log": [
-  "chernihiv: outage-data-ua без графіка на сьогодні"
- ]
+ "checked": "17:39 24.12.2026",
+ "ts": 1798126796,
+ "log": []
 }
