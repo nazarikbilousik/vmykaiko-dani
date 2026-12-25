@@ -13,13 +13,13 @@
    "changed": "08:00 25.12.2026"
   },
   "volyn": {
-   "checked": "21:22 25.12.2026",
+   "checked": "21:32 25.12.2026",
    "via": "outage-data-ua",
-   "hash": "6ab5913f07155299",
-   "changed": "00:02 25.12.2026"
+   "hash": "fc0ff0133e23c7e5",
+   "changed": "21:32 25.12.2026"
   },
   "dnipro": {
-   "checked": "21:22 25.12.2026",
+   "checked": "21:32 25.12.2026",
    "via": "own",
    "hash": "e9c37d487d9ba8fb",
    "changed": "16:52 25.12.2026"
@@ -134,12 +134,7 @@
   }
  },
  "stale": [],
- "checked": "21:31 25.12.2026",
- "ts": 1798227117,
- "log": [
-  "ternopil: outage-data-ua без графіка на сьогодні",
-  "ternopil: OE_OUTAGE_DATA без графіка на сьогодні",
-  "ternopil: Світлобот без графіка на сьогодні",
-  "sumy: Світлобот свіжіший за outage-data-ua"
- ]
+ "checked": "21:32 25.12.2026",
+ "ts": 1798227176,
+ "log": []
 }
