@@ -13,46 +13,46 @@
    "changed": "08:00 25.12.2026"
   },
   "volyn": {
-   "checked": "17:52 25.12.2026",
+   "checked": "18:02 25.12.2026",
    "via": "outage-data-ua",
    "hash": "6ab5913f07155299",
    "changed": "00:02 25.12.2026"
   },
   "dnipro": {
-   "checked": "17:52 25.12.2026",
+   "checked": "18:02 25.12.2026",
    "via": "own",
    "hash": "e9c37d487d9ba8fb",
    "changed": "16:52 25.12.2026"
   },
   "poltava": {
-   "checked": "17:53 25.12.2026",
+   "checked": "18:03 25.12.2026",
    "via": "outage-data-ua",
    "hash": "a49d9d6449d55a59",
    "changed": "16:13 25.12.2026"
   },
   "rivne": {
-   "checked": "17:53 25.12.2026",
+   "checked": "18:03 25.12.2026",
    "via": "own",
    "hash": "6f2c224e0fac9293",
    "changed": "08:03 25.12.2026"
   },
   "frankivsk": {
-   "checked": "17:54 25.12.2026",
+   "checked": "18:04 25.12.2026",
    "via": "OE_OUTAGE_DATA",
    "hash": "60c6bd09f46a72f1",
    "changed": "00:14 25.12.2026"
   },
   "mykolaiv": {
-   "checked": "17:54 25.12.2026",
+   "checked": "18:04 25.12.2026",
    "via": "outage-data-ua",
    "hash": "dd71becee23525c0",
    "changed": "17:04 25.12.2026"
   },
   "vinnytsia": {
-   "checked": "17:54 25.12.2026",
+   "checked": "18:04 25.12.2026",
    "via": "Світлобот",
-   "hash": "0910ae751d617c7d",
-   "changed": "16:04 25.12.2026"
+   "hash": "54a2ca044c6bce43",
+   "changed": "18:04 25.12.2026"
   },
   "zakarpattia": {
    "checked": "17:55 25.12.2026",
@@ -115,31 +115,29 @@
    "changed": "17:29 25.12.2026"
   },
   "sumy": {
-   "checked": "17:51 25.12.2026",
+   "checked": "18:01 25.12.2026",
    "via": "outage-data-ua",
    "hash": "0d4995dc580fe6b2",
    "changed": "15:51 25.12.2026"
   },
   "kyiv": {
-   "checked": "17:51 25.12.2026",
+   "checked": "18:01 25.12.2026",
    "via": "own",
    "hash": "28c8cb5010f97157",
    "changed": "12:11 25.12.2026"
   },
   "ternopil": {
-   "checked": "17:51 25.12.2026",
+   "checked": "18:01 25.12.2026",
    "via": "own",
    "hash": "7f51a3586b00a6fb",
    "changed": "08:01 25.12.2026"
   }
  },
  "stale": [],
- "checked": "18:00 25.12.2026",
- "ts": 1798214460,
+ "checked": "18:04 25.12.2026",
+ "ts": 1798214699,
  "log": [
-  "lviv: власне джерело без графіка на сьогодні",
-  "lviv: outage-data-ua без графіка на сьогодні",
-  "lviv: OE_OUTAGE_DATA без графіка на сьогодні",
-  "lviv: Світлобот без графіка на сьогодні"
+  "vinnytsia: gpv-voe-vinnytsia без графіка на сьогодні",
+  "frankivsk: outage-data-ua без графіка на сьогодні"
  ]
 }
