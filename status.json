@@ -103,16 +103,16 @@
    "changed": "21:38 25.12.2026"
   },
   "kirovohrad": {
-   "checked": "21:29 25.12.2026",
+   "checked": "21:39 25.12.2026",
    "via": "outage-data-ua",
    "hash": "db5ddee7bc7648a5",
    "changed": "21:29 25.12.2026"
   },
   "zaporizhzhia": {
-   "checked": "21:29 25.12.2026",
-   "via": "outage-data-ua",
-   "hash": "a93b02147d2c0109",
-   "changed": "21:29 25.12.2026"
+   "checked": "21:39 25.12.2026",
+   "via": "OE_OUTAGE_DATA",
+   "hash": "fa4ac809b116fa40",
+   "changed": "21:39 25.12.2026"
   },
   "sumy": {
    "checked": "21:31 25.12.2026",
@@ -134,7 +134,7 @@
   }
  },
  "stale": [],
- "checked": "21:38 25.12.2026",
- "ts": 1798227536,
+ "checked": "21:39 25.12.2026",
+ "ts": 1798227597,
  "log": []
 }
