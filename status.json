@@ -1,28 +1,28 @@
 {
  "regions": {
   "cherkasy": {
-   "checked": "10:10 25.12.2026",
+   "checked": "10:20 25.12.2026",
    "via": "OE_OUTAGE_DATA",
    "hash": "ffc1570aee004660",
    "changed": "00:10 25.12.2026"
   },
   "lviv": {
-   "checked": "10:10 25.12.2026",
+   "checked": "10:20 25.12.2026",
    "via": "own",
    "hash": "3e068aa5fed13706",
    "changed": "08:00 25.12.2026"
   },
   "volyn": {
-   "checked": "10:12 25.12.2026",
+   "checked": "10:22 25.12.2026",
    "via": "outage-data-ua",
    "hash": "6ab5913f07155299",
    "changed": "00:02 25.12.2026"
   },
   "dnipro": {
-   "checked": "10:12 25.12.2026",
+   "checked": "10:22 25.12.2026",
    "via": "own",
-   "hash": "76f978330bbeeaf9",
-   "changed": "09:22 25.12.2026"
+   "hash": "f2039efe0293096f",
+   "changed": "10:22 25.12.2026"
   },
   "poltava": {
    "checked": "10:13 25.12.2026",
@@ -115,26 +115,26 @@
    "changed": "10:19 25.12.2026"
   },
   "sumy": {
-   "checked": "10:11 25.12.2026",
+   "checked": "10:21 25.12.2026",
    "via": "outage-data-ua",
    "hash": "a9f18505cec839a4",
    "changed": "00:01 25.12.2026"
   },
   "kyiv": {
-   "checked": "10:11 25.12.2026",
+   "checked": "10:21 25.12.2026",
    "via": "own",
    "hash": "8b672f1fd3bf8719",
    "changed": "00:01 25.12.2026"
   },
   "ternopil": {
-   "checked": "10:11 25.12.2026",
+   "checked": "10:21 25.12.2026",
    "via": "own",
    "hash": "7f51a3586b00a6fb",
    "changed": "08:01 25.12.2026"
   }
  },
  "stale": [],
- "checked": "10:19 25.12.2026",
- "ts": 1798186796,
+ "checked": "10:22 25.12.2026",
+ "ts": 1798186976,
  "log": []
 }
