@@ -79,34 +79,34 @@
    "changed": "17:56 25.12.2026"
   },
   "khmelnytskyi": {
-   "checked": "17:47 25.12.2026",
+   "checked": "17:57 25.12.2026",
    "via": "own",
    "hash": "fb32e6b2b249c224",
    "changed": "08:07 25.12.2026"
   },
   "kharkiv": {
-   "checked": "17:47 25.12.2026",
+   "checked": "17:57 25.12.2026",
    "via": "OE_OUTAGE_DATA",
    "hash": "6e47b5c07c6dabb2",
    "changed": "00:07 25.12.2026"
   },
   "chernihiv": {
-   "checked": "17:48 25.12.2026",
+   "checked": "17:58 25.12.2026",
    "via": "OE_OUTAGE_DATA",
    "hash": "ed160ae302c6eca4",
    "changed": "17:08 25.12.2026"
   },
   "zhytomyr": {
-   "checked": "17:48 25.12.2026",
+   "checked": "17:58 25.12.2026",
    "via": "outage-data-ua",
    "hash": "8838f52aedfb3bdb",
    "changed": "17:38 25.12.2026"
   },
   "kirovohrad": {
-   "checked": "17:49 25.12.2026",
+   "checked": "17:59 25.12.2026",
    "via": "outage-data-ua",
-   "hash": "29a471b9c76a9435",
-   "changed": "15:49 25.12.2026"
+   "hash": "1637f090ea147652",
+   "changed": "17:59 25.12.2026"
   },
   "zaporizhzhia": {
    "checked": "17:49 25.12.2026",
@@ -134,10 +134,9 @@
   }
  },
  "stale": [],
- "checked": "17:56 25.12.2026",
- "ts": 1798214216,
+ "checked": "18:00 25.12.2026",
+ "ts": 1798214401,
  "log": [
-  "chernivtsi: outage-data-ua без графіка на сьогодні",
-  "chernivtsi: Світлобот без графіка на сьогодні"
+  "zaporizhzhia: свіжість Світлобота: HTTP 503"
  ]
 }
