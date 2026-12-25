@@ -55,25 +55,25 @@
    "changed": "00:04 26.12.2026"
   },
   "zakarpattia": {
-   "checked": "00:05 26.12.2026",
+   "checked": "00:15 26.12.2026",
    "via": "own",
    "hash": "e65442e5cc097cb9",
    "changed": "00:05 26.12.2026"
   },
   "kyivobl": {
-   "checked": "00:05 26.12.2026",
+   "checked": "00:15 26.12.2026",
    "via": "outage-data-ua",
    "hash": "c95bd9ebaa323704",
    "changed": "00:05 26.12.2026"
   },
   "chernivtsi": {
-   "checked": "00:06 26.12.2026",
-   "via": "own",
-   "hash": "61281dc5b19029b1",
-   "changed": "00:06 26.12.2026"
+   "checked": "00:16 26.12.2026",
+   "via": "Світлобот",
+   "hash": "ea7b98c795a31ea1",
+   "changed": "00:16 26.12.2026"
   },
   "odesa": {
-   "checked": "00:06 26.12.2026",
+   "checked": "00:16 26.12.2026",
    "via": "own",
    "hash": "6bfda5f0fe4cf6b0",
    "changed": "00:06 26.12.2026"
@@ -134,11 +134,11 @@
   }
  },
  "stale": [],
- "checked": "00:14 26.12.2026",
- "ts": 1798236896,
+ "checked": "00:17 26.12.2026",
+ "ts": 1798237021,
  "log": [
-  "frankivsk: outage-data-ua без графіка на сьогодні",
-  "vinnytsia: gpv-voe-vinnytsia без графіка на сьогодні",
-  "vinnytsia: Світлобот без графіка на сьогодні"
+  "chernivtsi: outage-data-ua без графіка на сьогодні",
+  "odesa: outage-data-ua без графіка на сьогодні",
+  "odesa: Світлобот без графіка на сьогодні"
  ]
 }
