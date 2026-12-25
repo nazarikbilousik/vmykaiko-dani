@@ -13,28 +13,28 @@
    "changed": "08:00 25.12.2026"
   },
   "volyn": {
-   "checked": "07:52 25.12.2026",
+   "checked": "08:02 25.12.2026",
    "via": "outage-data-ua",
    "hash": "6ab5913f07155299",
    "changed": "00:02 25.12.2026"
   },
   "dnipro": {
-   "checked": "07:52 25.12.2026",
+   "checked": "08:02 25.12.2026",
    "via": "own",
    "hash": "0a557e37ccd3c729",
    "changed": "00:02 25.12.2026"
   },
   "poltava": {
-   "checked": "07:53 25.12.2026",
+   "checked": "08:03 25.12.2026",
    "via": "outage-data-ua",
    "hash": "8c63270fd886caec",
    "changed": "07:53 25.12.2026"
   },
   "rivne": {
-   "checked": "07:53 25.12.2026",
+   "checked": "08:03 25.12.2026",
    "via": "own",
-   "hash": "803c86f3d35b57d3",
-   "changed": "00:03 25.12.2026"
+   "hash": "6f2c224e0fac9293",
+   "changed": "08:03 25.12.2026"
   },
   "frankivsk": {
    "checked": "07:54 25.12.2026",
@@ -134,11 +134,12 @@
   }
  },
  "stale": [],
- "checked": "08:01 25.12.2026",
- "ts": 1798178516,
+ "checked": "08:04 25.12.2026",
+ "ts": 1798178677,
  "log": [
-  "ternopil: outage-data-ua без графіка на сьогодні",
-  "ternopil: OE_OUTAGE_DATA без графіка на сьогодні",
-  "ternopil: Світлобот без графіка на сьогодні"
+  "rivne: власне джерело без графіка на сьогодні",
+  "rivne: outage-data-ua без графіка на сьогодні",
+  "rivne: OE_OUTAGE_DATA без графіка на сьогодні",
+  "rivne: Світлобот без графіка на сьогодні"
  ]
 }
