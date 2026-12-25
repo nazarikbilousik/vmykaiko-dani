@@ -91,16 +91,16 @@
    "changed": "00:07 26.12.2026"
   },
   "chernihiv": {
-   "checked": "23:58 25.12.2026",
+   "checked": "00:08 26.12.2026",
    "via": "OE_OUTAGE_DATA",
-   "hash": "febdd23c5210d4ef",
-   "changed": "22:18 25.12.2026"
+   "hash": "68866cf24becf674",
+   "changed": "00:08 26.12.2026"
   },
   "zhytomyr": {
-   "checked": "23:58 25.12.2026",
+   "checked": "00:08 26.12.2026",
    "via": "outage-data-ua",
-   "hash": "8ef64dabdf009a50",
-   "changed": "23:38 25.12.2026"
+   "hash": "e23c249a8bd55115",
+   "changed": "00:08 26.12.2026"
   },
   "kirovohrad": {
    "checked": "23:59 25.12.2026",
@@ -134,10 +134,7 @@
   }
  },
  "stale": [],
- "checked": "00:07 26.12.2026",
- "ts": 1798236477,
- "log": [
-  "kharkiv: outage-data-ua без графіка на сьогодні",
-  "khmelnytskyi: outage-data-ua без графіка на сьогодні"
- ]
+ "checked": "00:08 26.12.2026",
+ "ts": 1798236536,
+ "log": []
 }
