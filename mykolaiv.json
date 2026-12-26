@@ -1,7 +1,6 @@
 {
  "city": "mykolaiv",
  "source": "Миколаївобленерго",
- "via": "outage-data-ua",
  "demo": false,
  "days": [
   {
@@ -302,5 +301,5 @@
    }
   }
  ],
- "updated": "00:04 26.12.2026"
+ "updated": "13:04 26.12.2026"
 }
