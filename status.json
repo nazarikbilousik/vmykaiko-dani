@@ -1,13 +1,13 @@
 {
  "regions": {
   "cherkasy": {
-   "checked": "12:30 26.12.2026",
+   "checked": "12:40 26.12.2026",
    "via": "OE_OUTAGE_DATA",
    "hash": "70114cdb50306375",
    "changed": "00:10 26.12.2026"
   },
   "lviv": {
-   "checked": "12:30 26.12.2026",
+   "checked": "12:40 26.12.2026",
    "via": "own",
    "hash": "2961c1be25f412de",
    "changed": "08:00 26.12.2026"
@@ -103,38 +103,40 @@
    "changed": "12:38 26.12.2026"
   },
   "kirovohrad": {
-   "checked": "12:29 26.12.2026",
+   "checked": "12:39 26.12.2026",
    "via": "outage-data-ua",
    "hash": "94d7b2bb01c18183",
    "changed": "11:49 26.12.2026"
   },
   "zaporizhzhia": {
-   "checked": "12:29 26.12.2026",
+   "checked": "12:39 26.12.2026",
    "via": "outage-data-ua",
    "hash": "f391ab6a45313cf4",
    "changed": "11:39 26.12.2026"
   },
   "sumy": {
-   "checked": "12:31 26.12.2026",
+   "checked": "12:41 26.12.2026",
    "via": "Світлобот",
-   "hash": "3329fb109be9189f",
-   "changed": "11:41 26.12.2026"
+   "hash": "ac6a017c431addbe",
+   "changed": "12:41 26.12.2026"
   },
   "kyiv": {
-   "checked": "12:31 26.12.2026",
+   "checked": "12:41 26.12.2026",
    "via": "own",
    "hash": "2adf7c6ceacaebfc",
    "changed": "00:11 26.12.2026"
   },
   "ternopil": {
-   "checked": "12:31 26.12.2026",
+   "checked": "12:41 26.12.2026",
    "via": "OE_OUTAGE_DATA",
    "hash": "785f2f14b6f63d89",
    "changed": "00:01 26.12.2026"
   }
  },
  "stale": [],
- "checked": "12:38 26.12.2026",
- "ts": 1798281536,
- "log": []
+ "checked": "12:41 26.12.2026",
+ "ts": 1798281717,
+ "log": [
+  "sumy: outage-data-ua без графіка на сьогодні"
+ ]
 }
