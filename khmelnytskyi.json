@@ -1,7 +1,6 @@
 {
  "city": "khmelnytskyi",
  "source": "Хмельницькобленерго",
- "via": "outage-data-ua",
  "demo": false,
  "days": [
   {
@@ -48,5 +47,5 @@
    }
   }
  ],
- "updated": "10:47 26.12.2026"
+ "updated": "13:07 26.12.2026"
 }
