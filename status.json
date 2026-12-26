@@ -13,94 +13,94 @@
    "changed": "00:00 26.12.2026"
   },
   "volyn": {
-   "checked": "06:52 26.12.2026",
+   "checked": "07:02 26.12.2026",
    "via": "outage-data-ua",
    "hash": "ee8f15276f5b7459",
    "changed": "00:02 26.12.2026"
   },
   "dnipro": {
-   "checked": "06:52 26.12.2026",
+   "checked": "07:02 26.12.2026",
    "via": "own",
    "hash": "35e0c9cf20321733",
    "changed": "00:02 26.12.2026"
   },
   "poltava": {
-   "checked": "06:53 26.12.2026",
+   "checked": "07:03 26.12.2026",
    "via": "outage-data-ua",
    "hash": "7e3907b63bc39e5f",
    "changed": "06:23 26.12.2026"
   },
   "rivne": {
-   "checked": "06:53 26.12.2026",
+   "checked": "07:03 26.12.2026",
    "via": "own",
    "hash": "39bf74314daee396",
    "changed": "00:03 26.12.2026"
   },
   "frankivsk": {
-   "checked": "06:54 26.12.2026",
+   "checked": "07:04 26.12.2026",
    "via": "OE_OUTAGE_DATA",
    "hash": "1de6b2084ad9cb47",
    "changed": "00:14 26.12.2026"
   },
   "mykolaiv": {
-   "checked": "06:54 26.12.2026",
+   "checked": "07:04 26.12.2026",
    "via": "outage-data-ua",
    "hash": "a36d6118248cd5c4",
    "changed": "00:04 26.12.2026"
   },
   "vinnytsia": {
-   "checked": "06:54 26.12.2026",
+   "checked": "07:04 26.12.2026",
    "via": "Світлобот",
    "hash": "9a57f3b2b7ddea84",
    "changed": "02:14 26.12.2026"
   },
   "zakarpattia": {
-   "checked": "06:55 26.12.2026",
+   "checked": "07:05 26.12.2026",
    "via": "own",
    "hash": "e65442e5cc097cb9",
    "changed": "00:05 26.12.2026"
   },
   "kyivobl": {
-   "checked": "06:55 26.12.2026",
+   "checked": "07:05 26.12.2026",
    "via": "outage-data-ua",
    "hash": "c95bd9ebaa323704",
    "changed": "00:05 26.12.2026"
   },
   "chernivtsi": {
-   "checked": "06:56 26.12.2026",
+   "checked": "07:06 26.12.2026",
    "via": "Світлобот",
    "hash": "ea7b98c795a31ea1",
    "changed": "00:16 26.12.2026"
   },
   "odesa": {
-   "checked": "06:56 26.12.2026",
+   "checked": "07:06 26.12.2026",
    "via": "own",
    "hash": "6bfda5f0fe4cf6b0",
    "changed": "00:06 26.12.2026"
   },
   "khmelnytskyi": {
-   "checked": "06:57 26.12.2026",
+   "checked": "07:07 26.12.2026",
    "via": "OE_OUTAGE_DATA",
    "hash": "2524d4eb24ebd97f",
    "changed": "00:07 26.12.2026"
   },
   "kharkiv": {
-   "checked": "06:57 26.12.2026",
+   "checked": "07:07 26.12.2026",
    "via": "OE_OUTAGE_DATA",
    "hash": "e7a3eaf5627b7cce",
    "changed": "00:17 26.12.2026"
   },
   "chernihiv": {
-   "checked": "06:58 26.12.2026",
+   "checked": "07:08 26.12.2026",
    "via": "OE_OUTAGE_DATA",
    "hash": "b3cf7d3ea9e536f2",
    "changed": "00:18 26.12.2026"
   },
   "zhytomyr": {
-   "checked": "06:58 26.12.2026",
+   "checked": "07:08 26.12.2026",
    "via": "outage-data-ua",
-   "hash": "32f92903c9d2684f",
-   "changed": "06:38 26.12.2026"
+   "hash": "7328ebf6a7953622",
+   "changed": "07:08 26.12.2026"
   },
   "kirovohrad": {
    "checked": "06:59 26.12.2026",
@@ -115,31 +115,26 @@
    "changed": "00:09 26.12.2026"
   },
   "sumy": {
-   "checked": "06:51 26.12.2026",
+   "checked": "07:01 26.12.2026",
    "via": "Світлобот",
    "hash": "d2f5421cc64e83f5",
    "changed": "00:11 26.12.2026"
   },
   "kyiv": {
-   "checked": "06:51 26.12.2026",
+   "checked": "07:01 26.12.2026",
    "via": "own",
    "hash": "2adf7c6ceacaebfc",
    "changed": "00:11 26.12.2026"
   },
   "ternopil": {
-   "checked": "06:51 26.12.2026",
+   "checked": "07:01 26.12.2026",
    "via": "OE_OUTAGE_DATA",
    "hash": "785f2f14b6f63d89",
    "changed": "00:01 26.12.2026"
   }
  },
  "stale": [],
- "checked": "07:00 26.12.2026",
- "ts": 1798261259,
- "log": [
-  "lviv: власне джерело без графіка на сьогодні",
-  "lviv: outage-data-ua без графіка на сьогодні",
-  "lviv: OE_OUTAGE_DATA без графіка на сьогодні",
-  "lviv: Світлобот без графіка на сьогодні"
- ]
+ "checked": "07:08 26.12.2026",
+ "ts": 1798261736,
+ "log": []
 }
