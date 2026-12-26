@@ -37,55 +37,55 @@
    "changed": "08:03 26.12.2026"
   },
   "frankivsk": {
-   "checked": "10:34 26.12.2026",
+   "checked": "10:44 26.12.2026",
    "via": "OE_OUTAGE_DATA",
    "hash": "1de6b2084ad9cb47",
    "changed": "00:14 26.12.2026"
   },
   "mykolaiv": {
-   "checked": "10:34 26.12.2026",
+   "checked": "10:44 26.12.2026",
    "via": "outage-data-ua",
    "hash": "a36d6118248cd5c4",
    "changed": "00:04 26.12.2026"
   },
   "vinnytsia": {
-   "checked": "10:34 26.12.2026",
+   "checked": "10:44 26.12.2026",
    "via": "Світлобот",
    "hash": "9a57f3b2b7ddea84",
    "changed": "02:14 26.12.2026"
   },
   "zakarpattia": {
-   "checked": "10:35 26.12.2026",
+   "checked": "10:45 26.12.2026",
    "via": "own",
    "hash": "5fb8163d58b0b69f",
    "changed": "08:05 26.12.2026"
   },
   "kyivobl": {
-   "checked": "10:35 26.12.2026",
+   "checked": "10:45 26.12.2026",
    "via": "outage-data-ua",
    "hash": "e45c83533e8d164f",
    "changed": "10:15 26.12.2026"
   },
   "chernivtsi": {
-   "checked": "10:36 26.12.2026",
+   "checked": "10:46 26.12.2026",
    "via": "Світлобот",
    "hash": "ea7b98c795a31ea1",
    "changed": "08:56 26.12.2026"
   },
   "odesa": {
-   "checked": "10:36 26.12.2026",
+   "checked": "10:46 26.12.2026",
    "via": "outage-data-ua",
    "hash": "205124ef4d41ecc6",
    "changed": "07:56 26.12.2026"
   },
   "khmelnytskyi": {
-   "checked": "10:37 26.12.2026",
-   "via": "OE_OUTAGE_DATA",
-   "hash": "2524d4eb24ebd97f",
-   "changed": "00:07 26.12.2026"
+   "checked": "10:47 26.12.2026",
+   "via": "outage-data-ua",
+   "hash": "e761eb4d11458aa3",
+   "changed": "10:47 26.12.2026"
   },
   "kharkiv": {
-   "checked": "10:37 26.12.2026",
+   "checked": "10:47 26.12.2026",
    "via": "OE_OUTAGE_DATA",
    "hash": "e7a3eaf5627b7cce",
    "changed": "00:17 26.12.2026"
@@ -134,12 +134,9 @@
   }
  },
  "stale": [],
- "checked": "10:43 26.12.2026",
- "ts": 1798274637,
+ "checked": "10:47 26.12.2026",
+ "ts": 1798274876,
  "log": [
-  "rivne: власне джерело без графіка на сьогодні",
-  "rivne: outage-data-ua без графіка на сьогодні",
-  "rivne: OE_OUTAGE_DATA без графіка на сьогодні",
-  "rivne: Світлобот без графіка на сьогодні"
+  "kharkiv: outage-data-ua без графіка на сьогодні"
  ]
 }
