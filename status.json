@@ -1,16 +1,16 @@
 {
  "regions": {
   "cherkasy": {
-   "checked": "07:50 26.12.2026",
+   "checked": "08:00 26.12.2026",
    "via": "OE_OUTAGE_DATA",
    "hash": "70114cdb50306375",
    "changed": "00:10 26.12.2026"
   },
   "lviv": {
-   "checked": "07:50 26.12.2026",
+   "checked": "08:00 26.12.2026",
    "via": "own",
-   "hash": "4ea78bf7574f9a91",
-   "changed": "00:00 26.12.2026"
+   "hash": "2961c1be25f412de",
+   "changed": "08:00 26.12.2026"
   },
   "volyn": {
    "checked": "07:52 26.12.2026",
@@ -79,37 +79,37 @@
    "changed": "07:56 26.12.2026"
   },
   "khmelnytskyi": {
-   "checked": "07:47 26.12.2026",
+   "checked": "07:57 26.12.2026",
    "via": "OE_OUTAGE_DATA",
    "hash": "2524d4eb24ebd97f",
    "changed": "00:07 26.12.2026"
   },
   "kharkiv": {
-   "checked": "07:47 26.12.2026",
+   "checked": "07:57 26.12.2026",
    "via": "OE_OUTAGE_DATA",
    "hash": "e7a3eaf5627b7cce",
    "changed": "00:17 26.12.2026"
   },
   "chernihiv": {
-   "checked": "07:48 26.12.2026",
+   "checked": "07:58 26.12.2026",
    "via": "OE_OUTAGE_DATA",
    "hash": "b3cf7d3ea9e536f2",
    "changed": "00:18 26.12.2026"
   },
   "zhytomyr": {
-   "checked": "07:48 26.12.2026",
+   "checked": "07:58 26.12.2026",
    "via": "outage-data-ua",
    "hash": "1d9742144e50f9e2",
    "changed": "07:38 26.12.2026"
   },
   "kirovohrad": {
-   "checked": "07:49 26.12.2026",
+   "checked": "07:59 26.12.2026",
    "via": "outage-data-ua",
    "hash": "fc59b06ef675bf88",
    "changed": "07:39 26.12.2026"
   },
   "zaporizhzhia": {
-   "checked": "07:49 26.12.2026",
+   "checked": "07:59 26.12.2026",
    "via": "outage-data-ua",
    "hash": "bb89cd159d690bd9",
    "changed": "07:29 26.12.2026"
@@ -134,9 +134,12 @@
   }
  },
  "stale": [],
- "checked": "07:56 26.12.2026",
- "ts": 1798264620,
+ "checked": "08:00 26.12.2026",
+ "ts": 1798264858,
  "log": [
-  "chernivtsi: outage-data-ua без графіка на сьогодні"
+  "lviv: власне джерело без графіка на сьогодні",
+  "lviv: outage-data-ua без графіка на сьогодні",
+  "lviv: OE_OUTAGE_DATA без графіка на сьогодні",
+  "lviv: Світлобот без графіка на сьогодні"
  ]
 }
