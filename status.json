@@ -103,13 +103,13 @@
    "changed": "13:08 26.12.2026"
   },
   "kirovohrad": {
-   "checked": "12:59 26.12.2026",
-   "via": "outage-data-ua",
-   "hash": "94d7b2bb01c18183",
-   "changed": "11:49 26.12.2026"
+   "checked": "13:09 26.12.2026",
+   "via": "own",
+   "hash": "d7f4d6e7ad361a4d",
+   "changed": "13:09 26.12.2026"
   },
   "zaporizhzhia": {
-   "checked": "12:59 26.12.2026",
+   "checked": "13:09 26.12.2026",
    "via": "outage-data-ua",
    "hash": "f391ab6a45313cf4",
    "changed": "11:39 26.12.2026"
@@ -134,7 +134,7 @@
   }
  },
  "stale": [],
- "checked": "13:08 26.12.2026",
- "ts": 1798283336,
+ "checked": "13:09 26.12.2026",
+ "ts": 1798283396,
  "log": []
 }
