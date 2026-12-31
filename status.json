@@ -20,13 +20,13 @@
    "changed": "00:03 31.12.2026"
   },
   "dnipro": {
-   "checked": "05:12 31.12.2026",
+   "checked": "05:18 31.12.2026",
    "via": "own",
    "hash": "809d2f950e2a1b51",
    "changed": "02:47 31.12.2026"
   },
   "poltava": {
-   "checked": "05:13 31.12.2026",
+   "checked": "05:19 31.12.2026",
    "via": "outage-data-ua",
    "hash": "2a469d3bf84366e8",
    "changed": "05:07 31.12.2026"
@@ -62,7 +62,7 @@
    "changed": "00:06 31.12.2026"
   },
   "kyivobl": {
-   "checked": "05:15 31.12.2026",
+   "checked": "05:20 31.12.2026",
    "via": "outage-data-ua",
    "hash": "ef0a87f6aff41d2d",
    "changed": "03:03 31.12.2026"
@@ -80,34 +80,34 @@
    "changed": "00:05 31.12.2026"
   },
   "khmelnytskyi": {
-   "checked": "05:08 31.12.2026",
+   "checked": "05:18 31.12.2026",
    "via": "own",
    "hash": "4237cc6006151c24",
    "changed": "00:04 31.12.2026"
   },
   "kharkiv": {
-   "checked": "05:08 31.12.2026",
+   "checked": "05:18 31.12.2026",
    "via": "own",
    "hash": "74640b91552dfc3d",
    "changed": "03:39 31.12.2026"
   },
   "chernihiv": {
-   "checked": "05:08 31.12.2026",
+   "checked": "05:18 31.12.2026",
    "via": "own",
    "hash": "f9571b11e0f7e680",
    "changed": "00:02 31.12.2026"
   },
   "zhytomyr": {
-   "checked": "05:08 31.12.2026",
+   "checked": "05:18 31.12.2026",
    "via": "outage-data-ua",
    "hash": "689f33f0af9ee2f0",
    "changed": "05:04 31.12.2026"
   },
   "kirovohrad": {
-   "checked": "05:17 31.12.2026",
-   "via": "outage-data-ua",
-   "hash": "88464b226bfe22b2",
-   "changed": "05:17 31.12.2026"
+   "checked": "05:19 31.12.2026",
+   "via": "own",
+   "hash": "64749b87b53e32d1",
+   "changed": "05:19 31.12.2026"
   },
   "zaporizhzhia": {
    "checked": "05:17 31.12.2026",
@@ -116,7 +116,7 @@
    "changed": "05:17 31.12.2026"
   },
   "sumy": {
-   "checked": "05:11 31.12.2026",
+   "checked": "05:19 31.12.2026",
    "via": "outage-data-ua",
    "hash": "22bff59a42a70d07",
    "changed": "03:37 31.12.2026"
@@ -135,7 +135,7 @@
   }
  },
  "stale": [],
- "checked": "05:18 31.12.2026",
- "ts": 1798687081,
+ "checked": "05:20 31.12.2026",
+ "ts": 1798687203,
  "log": []
 }
