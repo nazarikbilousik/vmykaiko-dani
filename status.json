@@ -2,7 +2,7 @@
  "live": true,
  "regions": {
   "cherkasy": {
-   "checked": "17:03 31.12.2026",
+   "checked": "17:06 31.12.2026",
    "via": "own",
    "hash": "08bd864bcf84e5d4",
    "changed": "17:00 31.12.2026"
@@ -26,7 +26,7 @@
    "changed": "17:05 31.12.2026"
   },
   "poltava": {
-   "checked": "17:04 31.12.2026",
+   "checked": "17:07 31.12.2026",
    "via": "outage-data-ua",
    "hash": "377d7b347e6fb475",
    "changed": "16:57 31.12.2026"
@@ -50,19 +50,19 @@
    "changed": "02:33 31.12.2026"
   },
   "vinnytsia": {
-   "checked": "17:04 31.12.2026",
+   "checked": "17:07 31.12.2026",
    "via": "Світлобот",
-   "hash": "1509ca9785fc79fa",
-   "changed": "16:26 31.12.2026"
+   "hash": "786d7d1466d333fc",
+   "changed": "17:07 31.12.2026"
   },
   "zakarpattia": {
-   "checked": "16:55 31.12.2026",
+   "checked": "17:06 31.12.2026",
    "via": "own",
    "hash": "10b07b58beb7395c",
    "changed": "12:47 31.12.2026"
   },
   "kyivobl": {
-   "checked": "16:55 31.12.2026",
+   "checked": "17:07 31.12.2026",
    "via": "outage-data-ua",
    "hash": "a6da660ddad03774",
    "changed": "16:52 31.12.2026"
@@ -104,7 +104,7 @@
    "changed": "17:03 31.12.2026"
   },
   "kirovohrad": {
-   "checked": "17:00 31.12.2026",
+   "checked": "17:06 31.12.2026",
    "via": "own",
    "hash": "ea1771c936f6738f",
    "changed": "16:59 31.12.2026"
@@ -135,7 +135,9 @@
   }
  },
  "stale": [],
- "checked": "17:05 31.12.2026",
- "ts": 1798729558,
- "log": []
+ "checked": "17:07 31.12.2026",
+ "ts": 1798729628,
+ "log": [
+  "vinnytsia: gpv-voe-vinnytsia без графіка на сьогодні"
+ ]
 }
