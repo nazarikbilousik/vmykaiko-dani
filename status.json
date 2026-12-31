@@ -2,10 +2,10 @@
  "live": true,
  "regions": {
   "cherkasy": {
-   "checked": "08:00 31.12.2026",
-   "via": "own",
-   "hash": "200d62ea656e6aa9",
-   "changed": "08:00 31.12.2026"
+   "checked": "08:02 31.12.2026",
+   "via": "OE_OUTAGE_DATA",
+   "hash": "65749d00acd53cb1",
+   "changed": "08:02 31.12.2026"
   },
   "lviv": {
    "checked": "08:00 31.12.2026",
@@ -136,10 +136,8 @@
  },
  "stale": [],
  "checked": "08:02 31.12.2026",
- "ts": 1798696934,
+ "ts": 1798696979,
  "log": [
-  "ternopil: outage-data-ua без графіка на сьогодні",
-  "ternopil: OE_OUTAGE_DATA без графіка на сьогодні",
-  "ternopil: Світлобот без графіка на сьогодні"
+  "cherkasy: outage-data-ua без графіка на сьогодні"
  ]
 }
