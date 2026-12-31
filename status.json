@@ -20,7 +20,7 @@
    "changed": "08:03 31.12.2026"
   },
   "dnipro": {
-   "checked": "22:42 31.12.2026",
+   "checked": "22:48 31.12.2026",
    "via": "own",
    "hash": "34b23d833aa14af1",
    "changed": "20:05 31.12.2026"
@@ -80,34 +80,34 @@
    "changed": "08:06 31.12.2026"
   },
   "khmelnytskyi": {
-   "checked": "22:37 31.12.2026",
+   "checked": "22:48 31.12.2026",
    "via": "own",
    "hash": "9573af3bd4481648",
    "changed": "08:08 31.12.2026"
   },
   "kharkiv": {
-   "checked": "22:37 31.12.2026",
+   "checked": "22:48 31.12.2026",
    "via": "OE_OUTAGE_DATA",
    "hash": "048cf943ae26df50",
    "changed": "22:06 31.12.2026"
   },
   "chernihiv": {
-   "checked": "22:39 31.12.2026",
+   "checked": "22:48 31.12.2026",
    "via": "OE_OUTAGE_DATA",
    "hash": "688200e8314458f4",
    "changed": "20:36 31.12.2026"
   },
   "zhytomyr": {
-   "checked": "22:39 31.12.2026",
+   "checked": "22:48 31.12.2026",
    "via": "outage-data-ua",
    "hash": "540d0d2cca5765b1",
    "changed": "22:34 31.12.2026"
   },
   "kirovohrad": {
-   "checked": "22:39 31.12.2026",
+   "checked": "22:49 31.12.2026",
    "via": "own",
-   "hash": "281d1286c863a3e2",
-   "changed": "22:38 31.12.2026"
+   "hash": "14d19e45d43696f5",
+   "changed": "22:49 31.12.2026"
   },
   "zaporizhzhia": {
    "checked": "22:46 31.12.2026",
@@ -135,7 +135,7 @@
   }
  },
  "stale": [],
- "checked": "22:48 31.12.2026",
- "ts": 1798750081,
+ "checked": "22:49 31.12.2026",
+ "ts": 1798750198,
  "log": []
 }
