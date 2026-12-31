@@ -92,10 +92,10 @@
    "changed": "22:06 31.12.2026"
   },
   "chernihiv": {
-   "checked": "23:58 31.12.2026",
+   "checked": "00:00 01.01.2027",
    "via": "OE_OUTAGE_DATA",
-   "hash": "688200e8314458f4",
-   "changed": "20:36 31.12.2026"
+   "hash": "ec5ea93dc0fb6efa",
+   "changed": "00:00 01.01.2027"
   },
   "zhytomyr": {
    "checked": "23:58 31.12.2026",
@@ -136,6 +136,8 @@
  },
  "stale": [],
  "checked": "00:00 01.01.2027",
- "ts": 1798754401,
- "log": []
+ "ts": 1798754458,
+ "log": [
+  "chernihiv: outage-data-ua без графіка на сьогодні"
+ ]
 }
