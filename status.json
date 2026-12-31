@@ -14,7 +14,7 @@
    "changed": "00:01 01.01.2027"
   },
   "volyn": {
-   "checked": "00:03 01.01.2027",
+   "checked": "00:06 01.01.2027",
    "via": "own",
    "hash": "7769e32d454a40d1",
    "changed": "00:03 01.01.2027"
@@ -38,10 +38,10 @@
    "changed": "00:04 01.01.2027"
   },
   "frankivsk": {
-   "checked": "00:03 01.01.2027",
-   "via": "own",
-   "hash": "4a559de0a635b9c7",
-   "changed": "00:02 01.01.2027"
+   "checked": "00:07 01.01.2027",
+   "via": "OE_OUTAGE_DATA",
+   "hash": "ab851c2ad8187b0e",
+   "changed": "00:07 01.01.2027"
   },
   "mykolaiv": {
    "checked": "00:05 01.01.2027",
@@ -56,7 +56,7 @@
    "changed": "00:05 01.01.2027"
   },
   "zakarpattia": {
-   "checked": "00:06 01.01.2027",
+   "checked": "00:07 01.01.2027",
    "via": "own",
    "hash": "617ee467a5a791fb",
    "changed": "00:06 01.01.2027"
@@ -86,10 +86,10 @@
    "changed": "00:03 01.01.2027"
   },
   "kharkiv": {
-   "checked": "23:57 31.12.2026",
+   "checked": "00:06 01.01.2027",
    "via": "OE_OUTAGE_DATA",
-   "hash": "048cf943ae26df50",
-   "changed": "22:06 31.12.2026"
+   "hash": "81a6b9f95aea5aad",
+   "changed": "00:06 01.01.2027"
   },
   "chernihiv": {
    "checked": "00:00 01.01.2027",
@@ -135,9 +135,12 @@
   }
  },
  "stale": [],
- "checked": "00:06 01.01.2027",
- "ts": 1798754767,
+ "checked": "00:07 01.01.2027",
+ "ts": 1798754824,
  "log": [
+  "volyn: outage-data-ua без графіка на сьогодні",
+  "volyn: Світлобот без графіка на сьогодні",
+  "frankivsk: outage-data-ua без графіка на сьогодні",
   "zakarpattia: outage-data-ua без графіка на сьогодні",
   "zakarpattia: OE_OUTAGE_DATA без графіка на сьогодні",
   "zakarpattia: Світлобот без графіка на сьогодні"
