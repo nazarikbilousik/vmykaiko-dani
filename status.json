@@ -2,25 +2,25 @@
  "live": true,
  "regions": {
   "cherkasy": {
-   "checked": "12:00 31.12.2026",
+   "checked": "12:01 31.12.2026",
    "via": "own",
    "hash": "3b2229639c0bc1ec",
    "changed": "12:00 31.12.2026"
   },
   "lviv": {
-   "checked": "11:50 31.12.2026",
+   "checked": "12:01 31.12.2026",
    "via": "own",
    "hash": "d706e3322a3e5b20",
    "changed": "08:00 31.12.2026"
   },
   "volyn": {
-   "checked": "11:52 31.12.2026",
+   "checked": "12:02 31.12.2026",
    "via": "outage-data-ua",
    "hash": "bc178bd0088651ef",
    "changed": "08:03 31.12.2026"
   },
   "dnipro": {
-   "checked": "11:58 31.12.2026",
+   "checked": "12:02 31.12.2026",
    "via": "own",
    "hash": "1c35b9f21b74929f",
    "changed": "09:37 31.12.2026"
@@ -38,7 +38,7 @@
    "changed": "08:04 31.12.2026"
   },
   "frankivsk": {
-   "checked": "11:52 31.12.2026",
+   "checked": "12:02 31.12.2026",
    "via": "OE_OUTAGE_DATA",
    "hash": "085f7ce4b5abf8fc",
    "changed": "08:03 31.12.2026"
@@ -98,10 +98,10 @@
    "changed": "08:23 31.12.2026"
   },
   "zhytomyr": {
-   "checked": "11:58 31.12.2026",
+   "checked": "12:03 31.12.2026",
    "via": "outage-data-ua",
-   "hash": "3f2c21d5d15d8339",
-   "changed": "11:37 31.12.2026"
+   "hash": "d367a2cfc117db35",
+   "changed": "12:03 31.12.2026"
   },
   "kirovohrad": {
    "checked": "12:00 31.12.2026",
@@ -116,26 +116,26 @@
    "changed": "08:07 31.12.2026"
   },
   "sumy": {
-   "checked": "11:51 31.12.2026",
+   "checked": "12:01 31.12.2026",
    "via": "outage-data-ua",
    "hash": "22bff59a42a70d07",
    "changed": "03:37 31.12.2026"
   },
   "kyiv": {
-   "checked": "11:57 31.12.2026",
+   "checked": "12:01 31.12.2026",
    "via": "own",
    "hash": "3bdc9f4cf48705f2",
    "changed": "08:02 31.12.2026"
   },
   "ternopil": {
-   "checked": "11:51 31.12.2026",
+   "checked": "12:01 31.12.2026",
    "via": "own",
    "hash": "8976bd54b7c042e6",
    "changed": "08:02 31.12.2026"
   }
  },
  "stale": [],
- "checked": "12:00 31.12.2026",
- "ts": 1798711258,
+ "checked": "12:03 31.12.2026",
+ "ts": 1798711439,
  "log": []
 }
