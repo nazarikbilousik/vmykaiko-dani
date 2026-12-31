@@ -1,7 +1,6 @@
 {
  "city": "cherkasy",
  "source": "Черкасиобленерго",
- "via": "OE_OUTAGE_DATA",
  "demo": false,
  "days": [
   {
@@ -83,5 +82,5 @@
    }
   }
  ],
- "updated": "08:02 31.12.2026"
+ "updated": "08:10 31.12.2026"
 }
