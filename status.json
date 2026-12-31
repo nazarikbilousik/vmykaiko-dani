@@ -8,7 +8,7 @@
    "changed": "00:07 01.01.2027"
   },
   "lviv": {
-   "checked": "00:03 01.01.2027",
+   "checked": "00:09 01.01.2027",
    "via": "own",
    "hash": "3da53fdc9ecc8bdb",
    "changed": "00:01 01.01.2027"
@@ -20,7 +20,7 @@
    "changed": "00:03 01.01.2027"
   },
   "dnipro": {
-   "checked": "00:03 01.01.2027",
+   "checked": "00:08 01.01.2027",
    "via": "own",
    "hash": "7c7ee0dae19aec1f",
    "changed": "00:02 01.01.2027"
@@ -62,7 +62,7 @@
    "changed": "00:06 01.01.2027"
   },
   "kyivobl": {
-   "checked": "00:06 01.01.2027",
+   "checked": "00:08 01.01.2027",
    "via": "outage-data-ua",
    "hash": "c1ccfb07c2d1fe64",
    "changed": "00:06 01.01.2027"
@@ -80,13 +80,13 @@
    "changed": "00:04 01.01.2027"
   },
   "khmelnytskyi": {
-   "checked": "00:03 01.01.2027",
+   "checked": "00:08 01.01.2027",
    "via": "own",
    "hash": "ea6bf2543a4c173b",
    "changed": "00:03 01.01.2027"
   },
   "kharkiv": {
-   "checked": "00:06 01.01.2027",
+   "checked": "00:08 01.01.2027",
    "via": "OE_OUTAGE_DATA",
    "hash": "81a6b9f95aea5aad",
    "changed": "00:06 01.01.2027"
@@ -104,10 +104,10 @@
    "changed": "00:08 01.01.2027"
   },
   "kirovohrad": {
-   "checked": "23:59 31.12.2026",
-   "via": "outage-data-ua",
-   "hash": "1f0c528a5db0f1af",
-   "changed": "23:59 31.12.2026"
+   "checked": "00:08 01.01.2027",
+   "via": "own",
+   "hash": "7b98d767bddb14ae",
+   "changed": "00:08 01.01.2027"
   },
   "zaporizhzhia": {
    "checked": "00:07 01.01.2027",
@@ -122,7 +122,7 @@
    "changed": "00:01 01.01.2027"
   },
   "kyiv": {
-   "checked": "00:07 01.01.2027",
+   "checked": "00:08 01.01.2027",
    "via": "own",
    "hash": "e27e6d87a3c9835b",
    "changed": "00:02 01.01.2027"
@@ -135,10 +135,12 @@
   }
  },
  "stale": [],
- "checked": "00:08 01.01.2027",
- "ts": 1798754884,
+ "checked": "00:09 01.01.2027",
+ "ts": 1798754946,
  "log": [
-  "chernivtsi: outage-data-ua без графіка на сьогодні",
-  "chernivtsi: Світлобот без графіка на сьогодні"
+  "lviv: власне джерело без графіка на сьогодні",
+  "lviv: outage-data-ua без графіка на сьогодні",
+  "lviv: OE_OUTAGE_DATA без графіка на сьогодні",
+  "lviv: Світлобот без графіка на сьогодні"
  ]
 }
