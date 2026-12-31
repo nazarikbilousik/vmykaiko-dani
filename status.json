@@ -116,30 +116,30 @@
    "changed": "23:59 31.12.2026"
   },
   "sumy": {
-   "checked": "00:01 01.01.2027",
+   "checked": "00:02 01.01.2027",
    "via": "outage-data-ua",
    "hash": "2d22cff823a34ca8",
    "changed": "00:01 01.01.2027"
   },
   "kyiv": {
-   "checked": "23:59 31.12.2026",
+   "checked": "00:02 01.01.2027",
    "via": "own",
-   "hash": "170f60a911eb4d9b",
-   "changed": "20:17 31.12.2026"
+   "hash": "e27e6d87a3c9835b",
+   "changed": "00:02 01.01.2027"
   },
   "ternopil": {
-   "checked": "23:51 31.12.2026",
+   "checked": "00:02 01.01.2027",
    "via": "own",
-   "hash": "8976bd54b7c042e6",
-   "changed": "08:02 31.12.2026"
+   "hash": "05968f57b59d93ea",
+   "changed": "00:02 01.01.2027"
   }
  },
  "stale": [],
  "checked": "00:02 01.01.2027",
- "ts": 1798754526,
+ "ts": 1798754536,
  "log": [
-  "cherkasy: OE_OUTAGE_DATA без графіка на сьогодні",
-  "chernivtsi: outage-data-ua без графіка на сьогодні",
-  "chernivtsi: Світлобот без графіка на сьогодні"
+  "ternopil: outage-data-ua без графіка на сьогодні",
+  "ternopil: OE_OUTAGE_DATA без графіка на сьогодні",
+  "ternopil: Світлобот без графіка на сьогодні"
  ]
 }
