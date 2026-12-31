@@ -1,7 +1,6 @@
 {
  "city": "kirovohrad",
  "source": "Кіровоградобленерго",
- "via": "outage-data-ua",
  "demo": false,
  "days": [
   {
@@ -291,5 +290,5 @@
    }
   }
  ],
- "updated": "19:53 31.12.2026"
+ "updated": "19:59 31.12.2026"
 }
