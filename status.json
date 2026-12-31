@@ -116,28 +116,30 @@
    "changed": "07:04 31.12.2026"
   },
   "sumy": {
-   "checked": "07:51 31.12.2026",
+   "checked": "08:02 31.12.2026",
    "via": "outage-data-ua",
    "hash": "22bff59a42a70d07",
    "changed": "03:37 31.12.2026"
   },
   "kyiv": {
-   "checked": "08:01 31.12.2026",
+   "checked": "08:02 31.12.2026",
    "via": "own",
-   "hash": "9766d20dbb0437bd",
-   "changed": "00:36 31.12.2026"
+   "hash": "3bdc9f4cf48705f2",
+   "changed": "08:02 31.12.2026"
   },
   "ternopil": {
-   "checked": "07:51 31.12.2026",
+   "checked": "08:02 31.12.2026",
    "via": "own",
-   "hash": "5b2abd375032e1aa",
-   "changed": "00:02 31.12.2026"
+   "hash": "8976bd54b7c042e6",
+   "changed": "08:02 31.12.2026"
   }
  },
  "stale": [],
  "checked": "08:02 31.12.2026",
- "ts": 1798696924,
+ "ts": 1798696934,
  "log": [
-  "zhytomyr: Світлобот свіжіший за outage-data-ua"
+  "ternopil: outage-data-ua без графіка на сьогодні",
+  "ternopil: OE_OUTAGE_DATA без графіка на сьогодні",
+  "ternopil: Світлобот без графіка на сьогодні"
  ]
 }
