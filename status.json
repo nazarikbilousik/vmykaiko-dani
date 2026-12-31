@@ -26,10 +26,10 @@
    "changed": "09:37 31.12.2026"
   },
   "poltava": {
-   "checked": "15:11 31.12.2026",
-   "via": "OE_OUTAGE_DATA",
-   "hash": "13069c662ab3224c",
-   "changed": "15:11 31.12.2026"
+   "checked": "15:12 31.12.2026",
+   "via": "outage-data-ua",
+   "hash": "1fd2a909ff162780",
+   "changed": "15:12 31.12.2026"
   },
   "rivne": {
    "checked": "15:08 31.12.2026",
@@ -116,26 +116,26 @@
    "changed": "12:28 31.12.2026"
   },
   "sumy": {
-   "checked": "15:07 31.12.2026",
+   "checked": "15:12 31.12.2026",
    "via": "outage-data-ua",
    "hash": "55e0225d180ba1d2",
    "changed": "15:03 31.12.2026"
   },
   "kyiv": {
-   "checked": "15:06 31.12.2026",
+   "checked": "15:12 31.12.2026",
    "via": "own",
    "hash": "3bdc9f4cf48705f2",
    "changed": "08:02 31.12.2026"
   },
   "ternopil": {
-   "checked": "15:02 31.12.2026",
+   "checked": "15:12 31.12.2026",
    "via": "own",
    "hash": "8976bd54b7c042e6",
    "changed": "08:02 31.12.2026"
   }
  },
  "stale": [],
- "checked": "15:11 31.12.2026",
- "ts": 1798722719,
+ "checked": "15:12 31.12.2026",
+ "ts": 1798722779,
  "log": []
 }
