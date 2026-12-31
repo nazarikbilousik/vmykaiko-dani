@@ -92,13 +92,13 @@
    "changed": "14:57 31.12.2026"
   },
   "chernihiv": {
-   "checked": "16:48 31.12.2026",
+   "checked": "16:49 31.12.2026",
    "via": "OE_OUTAGE_DATA",
    "hash": "8061ec9815c11eef",
    "changed": "16:48 31.12.2026"
   },
   "zhytomyr": {
-   "checked": "16:48 31.12.2026",
+   "checked": "16:49 31.12.2026",
    "via": "outage-data-ua",
    "hash": "b1b02fde1b986bf2",
    "changed": "16:48 31.12.2026"
@@ -116,10 +116,10 @@
    "changed": "15:33 31.12.2026"
   },
   "sumy": {
-   "checked": "16:41 31.12.2026",
+   "checked": "16:49 31.12.2026",
    "via": "outage-data-ua",
-   "hash": "55e0225d180ba1d2",
-   "changed": "15:03 31.12.2026"
+   "hash": "6acebc3c487a9da8",
+   "changed": "16:49 31.12.2026"
   },
   "kyiv": {
    "checked": "16:47 31.12.2026",
@@ -136,8 +136,6 @@
  },
  "stale": [],
  "checked": "16:49 31.12.2026",
- "ts": 1798728541,
- "log": [
-  "chernihiv: outage-data-ua без графіка на сьогодні"
- ]
+ "ts": 1798728598,
+ "log": []
 }
