@@ -26,13 +26,13 @@
    "changed": "17:05 31.12.2026"
   },
   "poltava": {
-   "checked": "19:13 31.12.2026",
+   "checked": "19:24 31.12.2026",
    "via": "outage-data-ua",
    "hash": "6ba0e82f9fa322dc",
    "changed": "18:48 31.12.2026"
   },
   "rivne": {
-   "checked": "19:13 31.12.2026",
+   "checked": "19:24 31.12.2026",
    "via": "own",
    "hash": "8c1368b9bc934d7a",
    "changed": "08:04 31.12.2026"
@@ -44,25 +44,25 @@
    "changed": "13:34 31.12.2026"
   },
   "mykolaiv": {
-   "checked": "19:14 31.12.2026",
+   "checked": "19:24 31.12.2026",
    "via": "own",
    "hash": "0cda8d508fedfd1f",
    "changed": "02:33 31.12.2026"
   },
   "vinnytsia": {
-   "checked": "19:16 31.12.2026",
+   "checked": "19:24 31.12.2026",
    "via": "Світлобот",
    "hash": "e1b9a43c42992332",
    "changed": "19:16 31.12.2026"
   },
   "zakarpattia": {
-   "checked": "19:15 31.12.2026",
+   "checked": "19:25 31.12.2026",
    "via": "own",
    "hash": "10b07b58beb7395c",
    "changed": "12:47 31.12.2026"
   },
   "kyivobl": {
-   "checked": "19:15 31.12.2026",
+   "checked": "19:25 31.12.2026",
    "via": "outage-data-ua",
    "hash": "6289e0537b185172",
    "changed": "18:03 31.12.2026"
@@ -98,10 +98,10 @@
    "changed": "18:24 31.12.2026"
   },
   "zhytomyr": {
-   "checked": "19:23 31.12.2026",
-   "via": "outage-data-ua",
-   "hash": "aa8739ad3aff20c9",
-   "changed": "19:23 31.12.2026"
+   "checked": "19:26 31.12.2026",
+   "via": "Світлобот",
+   "hash": "30560e33c2229c13",
+   "changed": "19:26 31.12.2026"
   },
   "kirovohrad": {
    "checked": "19:19 31.12.2026",
@@ -135,7 +135,9 @@
   }
  },
  "stale": [],
- "checked": "19:23 31.12.2026",
- "ts": 1798737839,
- "log": []
+ "checked": "19:27 31.12.2026",
+ "ts": 1798738023,
+ "log": [
+  "zhytomyr: Світлобот свіжіший за outage-data-ua"
+ ]
 }
