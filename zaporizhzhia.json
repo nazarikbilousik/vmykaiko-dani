@@ -1,12 +1,12 @@
 {
  "city": "zaporizhzhia",
  "source": "Запоріжжяобленерго",
- "via": "OE_OUTAGE_DATA",
+ "via": "outage-data-ua",
  "demo": false,
  "days": [
   {
    "date": "31.12.2026",
-   "asOf": "12:22 31.12.2026",
+   "asOf": "12:25 31.12.2026",
    "groups": {
     "1.1": [
      [
@@ -159,5 +159,5 @@
    }
   }
  ],
- "updated": "12:26 31.12.2026"
+ "updated": "12:28 31.12.2026"
 }
