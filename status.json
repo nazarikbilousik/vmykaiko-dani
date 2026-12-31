@@ -2,13 +2,13 @@
  "live": true,
  "regions": {
   "cherkasy": {
-   "checked": "14:50 31.12.2026",
+   "checked": "15:00 31.12.2026",
    "via": "own",
    "hash": "3b2229639c0bc1ec",
    "changed": "12:00 31.12.2026"
   },
   "lviv": {
-   "checked": "14:50 31.12.2026",
+   "checked": "15:00 31.12.2026",
    "via": "own",
    "hash": "d706e3322a3e5b20",
    "changed": "08:00 31.12.2026"
@@ -26,10 +26,10 @@
    "changed": "09:37 31.12.2026"
   },
   "poltava": {
-   "checked": "14:58 31.12.2026",
+   "checked": "15:01 31.12.2026",
    "via": "outage-data-ua",
-   "hash": "fc8e9789a60f000b",
-   "changed": "14:58 31.12.2026"
+   "hash": "fd39d4036b967b8a",
+   "changed": "15:01 31.12.2026"
   },
   "rivne": {
    "checked": "14:53 31.12.2026",
@@ -92,25 +92,25 @@
    "changed": "14:57 31.12.2026"
   },
   "chernihiv": {
-   "checked": "14:48 31.12.2026",
+   "checked": "14:59 31.12.2026",
    "via": "OE_OUTAGE_DATA",
    "hash": "6c2ccb20160677cc",
    "changed": "08:23 31.12.2026"
   },
   "zhytomyr": {
-   "checked": "14:48 31.12.2026",
+   "checked": "14:59 31.12.2026",
    "via": "outage-data-ua",
    "hash": "d5b7df52b1d1ac43",
    "changed": "14:38 31.12.2026"
   },
   "kirovohrad": {
-   "checked": "14:50 31.12.2026",
+   "checked": "14:59 31.12.2026",
    "via": "own",
    "hash": "831c1f296e534896",
    "changed": "13:59 31.12.2026"
   },
   "zaporizhzhia": {
-   "checked": "14:50 31.12.2026",
+   "checked": "14:59 31.12.2026",
    "via": "outage-data-ua",
    "hash": "62327185d78de222",
    "changed": "12:28 31.12.2026"
@@ -135,7 +135,7 @@
   }
  },
  "stale": [],
- "checked": "14:58 31.12.2026",
- "ts": 1798721939,
+ "checked": "15:01 31.12.2026",
+ "ts": 1798722118,
  "log": []
 }
