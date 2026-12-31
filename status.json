@@ -2,140 +2,140 @@
  "live": true,
  "regions": {
   "cherkasy": {
-   "checked": "13:40 31.12.2026",
+   "checked": "13:50 31.12.2026",
    "via": "own",
    "hash": "3b2229639c0bc1ec",
    "changed": "12:00 31.12.2026"
   },
   "lviv": {
-   "checked": "13:40 31.12.2026",
+   "checked": "13:50 31.12.2026",
    "via": "own",
    "hash": "d706e3322a3e5b20",
    "changed": "08:00 31.12.2026"
   },
   "volyn": {
-   "checked": "13:42 31.12.2026",
+   "checked": "13:52 31.12.2026",
    "via": "outage-data-ua",
    "hash": "bc178bd0088651ef",
    "changed": "08:03 31.12.2026"
   },
   "dnipro": {
-   "checked": "13:42 31.12.2026",
+   "checked": "13:52 31.12.2026",
    "via": "own",
    "hash": "1c35b9f21b74929f",
    "changed": "09:37 31.12.2026"
   },
   "poltava": {
-   "checked": "13:33 31.12.2026",
+   "checked": "13:53 31.12.2026",
    "via": "outage-data-ua",
    "hash": "2a469d3bf84366e8",
    "changed": "05:07 31.12.2026"
   },
   "rivne": {
-   "checked": "13:37 31.12.2026",
+   "checked": "13:53 31.12.2026",
    "via": "own",
    "hash": "8c1368b9bc934d7a",
    "changed": "08:04 31.12.2026"
   },
   "frankivsk": {
-   "checked": "13:42 31.12.2026",
+   "checked": "13:52 31.12.2026",
    "via": "OE_OUTAGE_DATA",
    "hash": "52ed102c3dd5dc27",
    "changed": "13:34 31.12.2026"
   },
   "mykolaiv": {
-   "checked": "13:35 31.12.2026",
+   "checked": "13:54 31.12.2026",
    "via": "own",
    "hash": "0cda8d508fedfd1f",
    "changed": "02:33 31.12.2026"
   },
   "vinnytsia": {
-   "checked": "13:35 31.12.2026",
+   "checked": "13:54 31.12.2026",
    "via": "own",
    "hash": "5814fb37c489be61",
    "changed": "08:04 31.12.2026"
   },
   "zakarpattia": {
-   "checked": "13:35 31.12.2026",
+   "checked": "13:55 31.12.2026",
    "via": "own",
    "hash": "10b07b58beb7395c",
    "changed": "12:47 31.12.2026"
   },
   "kyivobl": {
-   "checked": "13:35 31.12.2026",
+   "checked": "13:55 31.12.2026",
    "via": "outage-data-ua",
    "hash": "869e3e707e0b9f8a",
    "changed": "13:03 31.12.2026"
   },
   "chernivtsi": {
-   "checked": "13:36 31.12.2026",
+   "checked": "13:56 31.12.2026",
    "via": "own",
    "hash": "5d6abaced86e9d67",
    "changed": "08:06 31.12.2026"
   },
   "odesa": {
-   "checked": "13:36 31.12.2026",
+   "checked": "13:56 31.12.2026",
    "via": "own",
    "hash": "d2c6516e9777887e",
    "changed": "08:06 31.12.2026"
   },
   "khmelnytskyi": {
-   "checked": "13:38 31.12.2026",
+   "checked": "13:47 31.12.2026",
    "via": "own",
    "hash": "9573af3bd4481648",
    "changed": "08:08 31.12.2026"
   },
   "kharkiv": {
-   "checked": "13:38 31.12.2026",
+   "checked": "13:47 31.12.2026",
    "via": "own",
    "hash": "74640b91552dfc3d",
    "changed": "03:39 31.12.2026"
   },
   "chernihiv": {
-   "checked": "13:38 31.12.2026",
+   "checked": "13:48 31.12.2026",
    "via": "OE_OUTAGE_DATA",
    "hash": "6c2ccb20160677cc",
    "changed": "08:23 31.12.2026"
   },
   "zhytomyr": {
-   "checked": "13:43 31.12.2026",
+   "checked": "13:48 31.12.2026",
    "via": "outage-data-ua",
    "hash": "23eb5efd43737e02",
    "changed": "13:43 31.12.2026"
   },
   "kirovohrad": {
-   "checked": "13:39 31.12.2026",
-   "via": "own",
-   "hash": "19818141d2c97229",
-   "changed": "09:49 31.12.2026"
+   "checked": "13:57 31.12.2026",
+   "via": "outage-data-ua",
+   "hash": "7e3f79ae70991891",
+   "changed": "13:57 31.12.2026"
   },
   "zaporizhzhia": {
-   "checked": "13:39 31.12.2026",
+   "checked": "13:49 31.12.2026",
    "via": "outage-data-ua",
    "hash": "62327185d78de222",
    "changed": "12:28 31.12.2026"
   },
   "sumy": {
-   "checked": "13:41 31.12.2026",
+   "checked": "13:51 31.12.2026",
    "via": "outage-data-ua",
    "hash": "22bff59a42a70d07",
    "changed": "03:37 31.12.2026"
   },
   "kyiv": {
-   "checked": "13:41 31.12.2026",
+   "checked": "13:56 31.12.2026",
    "via": "own",
    "hash": "3bdc9f4cf48705f2",
    "changed": "08:02 31.12.2026"
   },
   "ternopil": {
-   "checked": "13:41 31.12.2026",
+   "checked": "13:51 31.12.2026",
    "via": "own",
    "hash": "8976bd54b7c042e6",
    "changed": "08:02 31.12.2026"
   }
  },
  "stale": [],
- "checked": "13:43 31.12.2026",
- "ts": 1798717439,
+ "checked": "13:57 31.12.2026",
+ "ts": 1798718279,
  "log": []
 }
