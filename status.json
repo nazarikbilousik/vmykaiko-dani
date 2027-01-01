@@ -56,16 +56,16 @@
    "changed": "00:04 02.01.2027"
   },
   "zakarpattia": {
-   "checked": "12:17 01.01.2027",
+   "checked": "00:06 02.01.2027",
    "via": "own",
-   "hash": "9f0bc4e786f4d2e6",
-   "changed": "12:17 01.01.2027"
+   "hash": "0370e2d7eb14eb6f",
+   "changed": "00:06 02.01.2027"
   },
   "kyivobl": {
-   "checked": "23:55 01.01.2027",
+   "checked": "00:06 02.01.2027",
    "via": "outage-data-ua",
-   "hash": "27bb970fdd48d0f1",
-   "changed": "23:43 01.01.2027"
+   "hash": "0ad563cd5f3f4148",
+   "changed": "00:06 02.01.2027"
   },
   "chernivtsi": {
    "checked": "00:01 02.01.2027",
@@ -134,13 +134,12 @@
    "changed": "00:02 02.01.2027"
   }
  },
- "stale": [
-  "zakarpattia"
- ],
+ "stale": [],
  "checked": "00:06 02.01.2027",
- "ts": 1798841166,
+ "ts": 1798841176,
  "log": [
-  "volyn: outage-data-ua без графіка на сьогодні",
-  "volyn: Світлобот без графіка на сьогодні"
+  "zakarpattia: outage-data-ua без графіка на сьогодні",
+  "zakarpattia: OE_OUTAGE_DATA без графіка на сьогодні",
+  "zakarpattia: Світлобот без графіка на сьогодні"
  ]
 }
