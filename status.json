@@ -44,13 +44,13 @@
    "changed": "00:02 02.01.2027"
   },
   "mykolaiv": {
-   "checked": "00:03 02.01.2027",
+   "checked": "00:05 02.01.2027",
    "via": "own",
-   "hash": "2a9b9cf538d40c05",
-   "changed": "00:03 02.01.2027"
+   "hash": "a0fd726a042277ec",
+   "changed": "00:05 02.01.2027"
   },
   "vinnytsia": {
-   "checked": "00:04 02.01.2027",
+   "checked": "00:05 02.01.2027",
    "via": "own",
    "hash": "5a2893d3c237bc2c",
    "changed": "00:04 02.01.2027"
@@ -138,11 +138,8 @@
   "zakarpattia"
  ],
  "checked": "00:05 02.01.2027",
- "ts": 1798841104,
+ "ts": 1798841110,
  "log": [
-  "ternopil: outage-data-ua без графіка на сьогодні",
-  "ternopil: OE_OUTAGE_DATA без графіка на сьогодні",
-  "ternopil: Світлобот без графіка на сьогодні",
   "vinnytsia: gpv-voe-vinnytsia без графіка на сьогодні",
   "vinnytsia: Світлобот без графіка на сьогодні"
  ]
