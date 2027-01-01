@@ -14,43 +14,43 @@
    "changed": "08:01 01.01.2027"
   },
   "volyn": {
-   "checked": "15:33 01.01.2027",
+   "checked": "15:43 01.01.2027",
    "via": "own",
    "hash": "a843f4c4b68eb6e8",
    "changed": "08:02 01.01.2027"
   },
   "dnipro": {
-   "checked": "15:38 01.01.2027",
+   "checked": "15:43 01.01.2027",
    "via": "own",
    "hash": "7c7ee0dae19aec1f",
    "changed": "00:02 01.01.2027"
   },
   "poltava": {
-   "checked": "15:42 01.01.2027",
+   "checked": "15:43 01.01.2027",
    "via": "outage-data-ua",
    "hash": "cbfb7ea65610fc60",
    "changed": "15:42 01.01.2027"
   },
   "rivne": {
-   "checked": "15:33 01.01.2027",
+   "checked": "15:43 01.01.2027",
    "via": "own",
    "hash": "dc567adc68bc07ed",
    "changed": "08:04 01.01.2027"
   },
   "frankivsk": {
-   "checked": "15:33 01.01.2027",
+   "checked": "15:43 01.01.2027",
    "via": "OE_OUTAGE_DATA",
    "hash": "13b0e3a35130c78b",
    "changed": "08:02 01.01.2027"
   },
   "mykolaiv": {
-   "checked": "15:34 01.01.2027",
+   "checked": "15:44 01.01.2027",
    "via": "own",
    "hash": "ef4dc9672ed03d02",
    "changed": "00:05 01.01.2027"
   },
   "vinnytsia": {
-   "checked": "15:34 01.01.2027",
+   "checked": "15:44 01.01.2027",
    "via": "own",
    "hash": "ccdbc519f83288f1",
    "changed": "08:04 01.01.2027"
@@ -62,19 +62,19 @@
    "changed": "12:17 01.01.2027"
   },
   "kyivobl": {
-   "checked": "15:35 01.01.2027",
+   "checked": "15:45 01.01.2027",
    "via": "outage-data-ua",
    "hash": "d18e814f5bc1d4c4",
    "changed": "15:07 01.01.2027"
   },
   "chernivtsi": {
-   "checked": "15:36 01.01.2027",
+   "checked": "15:46 01.01.2027",
    "via": "own",
    "hash": "907b67c269cdec05",
    "changed": "08:06 01.01.2027"
   },
   "odesa": {
-   "checked": "15:36 01.01.2027",
+   "checked": "15:46 01.01.2027",
    "via": "own",
    "hash": "dea0c653a088364a",
    "changed": "08:06 01.01.2027"
@@ -104,10 +104,10 @@
    "changed": "15:33 01.01.2027"
   },
   "kirovohrad": {
-   "checked": "15:39 01.01.2027",
-   "via": "own",
-   "hash": "9da221d8fe663fc0",
-   "changed": "11:58 01.01.2027"
+   "checked": "15:47 01.01.2027",
+   "via": "outage-data-ua",
+   "hash": "3dd17bda37237ba6",
+   "changed": "15:47 01.01.2027"
   },
   "zaporizhzhia": {
    "checked": "15:39 01.01.2027",
@@ -122,7 +122,7 @@
    "changed": "11:23 01.01.2027"
   },
   "kyiv": {
-   "checked": "15:41 01.01.2027",
+   "checked": "15:46 01.01.2027",
    "via": "own",
    "hash": "e27e6d87a3c9835b",
    "changed": "00:02 01.01.2027"
@@ -137,7 +137,7 @@
  "stale": [
   "zakarpattia"
  ],
- "checked": "15:42 01.01.2027",
- "ts": 1798810979,
+ "checked": "15:47 01.01.2027",
+ "ts": 1798811279,
  "log": []
 }
