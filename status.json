@@ -50,10 +50,10 @@
    "changed": "00:03 02.01.2027"
   },
   "vinnytsia": {
-   "checked": "23:54 01.01.2027",
+   "checked": "00:04 02.01.2027",
    "via": "own",
-   "hash": "ccdbc519f83288f1",
-   "changed": "08:04 01.01.2027"
+   "hash": "5a2893d3c237bc2c",
+   "changed": "00:04 02.01.2027"
   },
   "zakarpattia": {
    "checked": "12:17 01.01.2027",
@@ -128,7 +128,7 @@
    "changed": "00:02 02.01.2027"
   },
   "ternopil": {
-   "checked": "00:02 02.01.2027",
+   "checked": "00:04 02.01.2027",
    "via": "own",
    "hash": "9dee8515890cf49f",
    "changed": "00:02 02.01.2027"
@@ -137,12 +137,13 @@
  "stale": [
   "zakarpattia"
  ],
- "checked": "00:04 02.01.2027",
- "ts": 1798841057,
+ "checked": "00:05 02.01.2027",
+ "ts": 1798841104,
  "log": [
-  "rivne: власне джерело без графіка на сьогодні",
-  "rivne: outage-data-ua без графіка на сьогодні",
-  "rivne: OE_OUTAGE_DATA без графіка на сьогодні",
-  "rivne: Світлобот без графіка на сьогодні"
+  "ternopil: outage-data-ua без графіка на сьогодні",
+  "ternopil: OE_OUTAGE_DATA без графіка на сьогодні",
+  "ternopil: Світлобот без графіка на сьогодні",
+  "vinnytsia: gpv-voe-vinnytsia без графіка на сьогодні",
+  "vinnytsia: Світлобот без графіка на сьогодні"
  ]
 }
