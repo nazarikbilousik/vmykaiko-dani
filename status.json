@@ -2,13 +2,13 @@
  "live": true,
  "regions": {
   "cherkasy": {
-   "checked": "11:00 01.01.2027",
+   "checked": "11:02 01.01.2027",
    "via": "own",
-   "hash": "aa96822ff7ed4e3b",
-   "changed": "11:00 01.01.2027"
+   "hash": "827d27df3993ac54",
+   "changed": "11:02 01.01.2027"
   },
   "lviv": {
-   "checked": "10:50 01.01.2027",
+   "checked": "11:01 01.01.2027",
    "via": "own",
    "hash": "3c68c2faf35da5b6",
    "changed": "08:01 01.01.2027"
@@ -62,7 +62,7 @@
    "changed": "08:05 01.01.2027"
   },
   "kyivobl": {
-   "checked": "10:55 01.01.2027",
+   "checked": "11:01 01.01.2027",
    "via": "outage-data-ua",
    "hash": "242ecbcf1f715b26",
    "changed": "10:47 01.01.2027"
@@ -116,26 +116,26 @@
    "changed": "08:58 01.01.2027"
   },
   "sumy": {
-   "checked": "10:51 01.01.2027",
+   "checked": "11:01 01.01.2027",
    "via": "Світлобот",
    "hash": "7fbf2aef530daefd",
    "changed": "00:09 01.01.2027"
   },
   "kyiv": {
-   "checked": "10:56 01.01.2027",
+   "checked": "11:01 01.01.2027",
    "via": "own",
    "hash": "e27e6d87a3c9835b",
    "changed": "00:02 01.01.2027"
   },
   "ternopil": {
-   "checked": "10:51 01.01.2027",
+   "checked": "11:01 01.01.2027",
    "via": "own",
    "hash": "52a2a6c170c4afc7",
    "changed": "08:01 01.01.2027"
   }
  },
  "stale": [],
- "checked": "11:00 01.01.2027",
- "ts": 1798794059,
+ "checked": "11:02 01.01.2027",
+ "ts": 1798794179,
  "log": []
 }
