@@ -2,16 +2,16 @@
  "live": true,
  "regions": {
   "cherkasy": {
-   "checked": "23:50 01.01.2027",
+   "checked": "00:01 02.01.2027",
    "via": "own",
-   "hash": "004a3f6657cf2c44",
-   "changed": "19:36 01.01.2027"
+   "hash": "5aab84bd1beae998",
+   "changed": "00:01 02.01.2027"
   },
   "lviv": {
-   "checked": "23:50 01.01.2027",
+   "checked": "00:01 02.01.2027",
    "via": "own",
-   "hash": "3c68c2faf35da5b6",
-   "changed": "08:01 01.01.2027"
+   "hash": "0d5f109431656cc3",
+   "changed": "00:01 02.01.2027"
   },
   "volyn": {
    "checked": "23:52 01.01.2027",
@@ -137,9 +137,12 @@
  "stale": [
   "zakarpattia"
  ],
- "checked": "00:00 02.01.2027",
- "ts": 1798840858,
+ "checked": "00:01 02.01.2027",
+ "ts": 1798840870,
  "log": [
-  "chernihiv: outage-data-ua без графіка на сьогодні"
+  "lviv: власне джерело без графіка на сьогодні",
+  "lviv: outage-data-ua без графіка на сьогодні",
+  "lviv: OE_OUTAGE_DATA без графіка на сьогодні",
+  "lviv: Світлобот без графіка на сьогодні"
  ]
 }
