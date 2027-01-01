@@ -20,16 +20,16 @@
    "changed": "08:02 01.01.2027"
   },
   "dnipro": {
-   "checked": "16:32 01.01.2027",
+   "checked": "16:38 01.01.2027",
    "via": "own",
    "hash": "7c7ee0dae19aec1f",
    "changed": "00:02 01.01.2027"
   },
   "poltava": {
-   "checked": "16:37 01.01.2027",
+   "checked": "16:38 01.01.2027",
    "via": "outage-data-ua",
-   "hash": "3f0e889f05b10c6a",
-   "changed": "16:37 01.01.2027"
+   "hash": "95e2f69f05e20c30",
+   "changed": "16:38 01.01.2027"
   },
   "rivne": {
    "checked": "16:37 01.01.2027",
@@ -80,13 +80,13 @@
    "changed": "08:06 01.01.2027"
   },
   "khmelnytskyi": {
-   "checked": "16:27 01.01.2027",
+   "checked": "16:38 01.01.2027",
    "via": "own",
    "hash": "28078750ac0f091a",
    "changed": "08:07 01.01.2027"
   },
   "kharkiv": {
-   "checked": "16:27 01.01.2027",
+   "checked": "16:38 01.01.2027",
    "via": "OE_OUTAGE_DATA",
    "hash": "81a6b9f95aea5aad",
    "changed": "00:06 01.01.2027"
@@ -138,11 +138,6 @@
   "zakarpattia"
  ],
  "checked": "16:38 01.01.2027",
- "ts": 1798814320,
- "log": [
-  "rivne: власне джерело без графіка на сьогодні",
-  "rivne: outage-data-ua без графіка на сьогодні",
-  "rivne: OE_OUTAGE_DATA без графіка на сьогодні",
-  "rivne: Світлобот без графіка на сьогодні"
- ]
+ "ts": 1798814339,
+ "log": []
 }
