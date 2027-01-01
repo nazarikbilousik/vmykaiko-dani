@@ -14,31 +14,31 @@
    "changed": "00:01 02.01.2027"
   },
   "volyn": {
-   "checked": "00:52 02.01.2027",
+   "checked": "01:02 02.01.2027",
    "via": "own",
    "hash": "5f1039cd2a1cfcd7",
    "changed": "00:03 02.01.2027"
   },
   "dnipro": {
-   "checked": "00:58 02.01.2027",
+   "checked": "01:02 02.01.2027",
    "via": "own",
    "hash": "87f3ca013960ec4c",
    "changed": "00:02 02.01.2027"
   },
   "poltava": {
-   "checked": "00:53 02.01.2027",
+   "checked": "01:03 02.01.2027",
    "via": "outage-data-ua",
    "hash": "05f0120c2bbc3f78",
    "changed": "00:08 02.01.2027"
   },
   "rivne": {
-   "checked": "00:53 02.01.2027",
+   "checked": "01:03 02.01.2027",
    "via": "own",
    "hash": "9c07aae45c36446a",
    "changed": "00:04 02.01.2027"
   },
   "frankivsk": {
-   "checked": "00:52 02.01.2027",
+   "checked": "01:02 02.01.2027",
    "via": "OE_OUTAGE_DATA",
    "hash": "02cd8b878f65a9b8",
    "changed": "00:07 02.01.2027"
@@ -98,10 +98,10 @@
    "changed": "00:11 02.01.2027"
   },
   "zhytomyr": {
-   "checked": "00:58 02.01.2027",
+   "checked": "01:04 02.01.2027",
    "via": "outage-data-ua",
-   "hash": "ac918cfb545281fd",
-   "changed": "00:32 02.01.2027"
+   "hash": "9fc8f5c19284dc7a",
+   "changed": "01:04 02.01.2027"
   },
   "kirovohrad": {
    "checked": "00:59 02.01.2027",
@@ -135,12 +135,7 @@
   }
  },
  "stale": [],
- "checked": "01:02 02.01.2027",
- "ts": 1798844530,
- "log": [
-  "ternopil: outage-data-ua без графіка на сьогодні",
-  "ternopil: OE_OUTAGE_DATA без графіка на сьогодні",
-  "ternopil: Світлобот без графіка на сьогодні",
-  "sumy: Світлобот свіжіший за outage-data-ua"
- ]
+ "checked": "01:04 02.01.2027",
+ "ts": 1798844700,
+ "log": []
 }
