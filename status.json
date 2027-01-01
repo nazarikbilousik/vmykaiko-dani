@@ -2,13 +2,13 @@
  "live": true,
  "regions": {
   "cherkasy": {
-   "checked": "08:50 01.01.2027",
+   "checked": "09:01 01.01.2027",
    "via": "own",
    "hash": "15cbae558c1f2ebe",
    "changed": "00:07 01.01.2027"
   },
   "lviv": {
-   "checked": "08:50 01.01.2027",
+   "checked": "09:01 01.01.2027",
    "via": "own",
    "hash": "3c68c2faf35da5b6",
    "changed": "08:01 01.01.2027"
@@ -26,10 +26,10 @@
    "changed": "00:02 01.01.2027"
   },
   "poltava": {
-   "checked": "08:53 01.01.2027",
-   "via": "outage-data-ua",
-   "hash": "29023204d137c25b",
-   "changed": "08:00 01.01.2027"
+   "checked": "09:01 01.01.2027",
+   "via": "OE_OUTAGE_DATA",
+   "hash": "42e1b1a699552e2d",
+   "changed": "09:01 01.01.2027"
   },
   "rivne": {
    "checked": "08:53 01.01.2027",
@@ -135,7 +135,7 @@
   }
  },
  "stale": [],
- "checked": "09:00 01.01.2027",
- "ts": 1798786859,
+ "checked": "09:01 01.01.2027",
+ "ts": 1798786919,
  "log": []
 }
