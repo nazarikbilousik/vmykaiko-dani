@@ -26,13 +26,13 @@
    "changed": "21:15 01.01.2027"
   },
   "poltava": {
-   "checked": "22:53 01.01.2027",
+   "checked": "23:07 01.01.2027",
    "via": "outage-data-ua",
-   "hash": "32f42f4990e1d1f4",
-   "changed": "22:24 01.01.2027"
+   "hash": "10dfdce8f6907e7a",
+   "changed": "23:07 01.01.2027"
   },
   "rivne": {
-   "checked": "22:53 01.01.2027",
+   "checked": "23:07 01.01.2027",
    "via": "own",
    "hash": "dc567adc68bc07ed",
    "changed": "08:04 01.01.2027"
@@ -44,13 +44,13 @@
    "changed": "08:02 01.01.2027"
   },
   "mykolaiv": {
-   "checked": "22:54 01.01.2027",
+   "checked": "23:04 01.01.2027",
    "via": "own",
    "hash": "faeeb9ae398b61e7",
    "changed": "22:17 01.01.2027"
   },
   "vinnytsia": {
-   "checked": "22:54 01.01.2027",
+   "checked": "23:04 01.01.2027",
    "via": "own",
    "hash": "ccdbc519f83288f1",
    "changed": "08:04 01.01.2027"
@@ -62,19 +62,19 @@
    "changed": "12:17 01.01.2027"
   },
   "kyivobl": {
-   "checked": "22:55 01.01.2027",
+   "checked": "23:05 01.01.2027",
    "via": "outage-data-ua",
    "hash": "561f7024eb545d48",
    "changed": "19:27 01.01.2027"
   },
   "chernivtsi": {
-   "checked": "22:56 01.01.2027",
+   "checked": "23:06 01.01.2027",
    "via": "own",
    "hash": "907b67c269cdec05",
    "changed": "08:06 01.01.2027"
   },
   "odesa": {
-   "checked": "22:56 01.01.2027",
+   "checked": "23:06 01.01.2027",
    "via": "own",
    "hash": "dea0c653a088364a",
    "changed": "08:06 01.01.2027"
@@ -122,7 +122,7 @@
    "changed": "21:47 01.01.2027"
   },
   "kyiv": {
-   "checked": "23:01 01.01.2027",
+   "checked": "23:06 01.01.2027",
    "via": "own",
    "hash": "8555b04f5b706065",
    "changed": "20:46 01.01.2027"
@@ -137,7 +137,12 @@
  "stale": [
   "zakarpattia"
  ],
- "checked": "23:03 01.01.2027",
- "ts": 1798837439,
- "log": []
+ "checked": "23:08 01.01.2027",
+ "ts": 1798837720,
+ "log": [
+  "rivne: власне джерело без графіка на сьогодні",
+  "rivne: outage-data-ua без графіка на сьогодні",
+  "rivne: OE_OUTAGE_DATA без графіка на сьогодні",
+  "rivne: Світлобот без графіка на сьогодні"
+ ]
 }
