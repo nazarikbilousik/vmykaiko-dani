@@ -2,13 +2,13 @@
  "live": true,
  "regions": {
   "cherkasy": {
-   "checked": "07:20 01.01.2027",
+   "checked": "07:30 01.01.2027",
    "via": "own",
    "hash": "15cbae558c1f2ebe",
    "changed": "00:07 01.01.2027"
   },
   "lviv": {
-   "checked": "07:20 01.01.2027",
+   "checked": "07:30 01.01.2027",
    "via": "own",
    "hash": "3da53fdc9ecc8bdb",
    "changed": "00:01 01.01.2027"
@@ -20,7 +20,7 @@
    "changed": "00:03 01.01.2027"
   },
   "dnipro": {
-   "checked": "07:22 01.01.2027",
+   "checked": "07:28 01.01.2027",
    "via": "own",
    "hash": "7c7ee0dae19aec1f",
    "changed": "00:02 01.01.2027"
@@ -80,40 +80,40 @@
    "changed": "00:04 01.01.2027"
   },
   "khmelnytskyi": {
-   "checked": "07:17 01.01.2027",
+   "checked": "07:28 01.01.2027",
    "via": "own",
    "hash": "ea6bf2543a4c173b",
    "changed": "00:03 01.01.2027"
   },
   "kharkiv": {
-   "checked": "07:17 01.01.2027",
+   "checked": "07:28 01.01.2027",
    "via": "OE_OUTAGE_DATA",
    "hash": "81a6b9f95aea5aad",
    "changed": "00:06 01.01.2027"
   },
   "chernihiv": {
-   "checked": "07:18 01.01.2027",
+   "checked": "07:28 01.01.2027",
    "via": "OE_OUTAGE_DATA",
    "hash": "7269422980bc6192",
    "changed": "00:09 01.01.2027"
   },
   "zhytomyr": {
-   "checked": "07:27 01.01.2027",
-   "via": "outage-data-ua",
-   "hash": "7a266973d78e486c",
-   "changed": "07:27 01.01.2027"
+   "checked": "07:32 01.01.2027",
+   "via": "Світлобот",
+   "hash": "f2a0131ce4595f64",
+   "changed": "07:32 01.01.2027"
   },
   "kirovohrad": {
-   "checked": "07:19 01.01.2027",
+   "checked": "07:29 01.01.2027",
    "via": "own",
    "hash": "f9ab874da8662f30",
    "changed": "00:18 01.01.2027"
   },
   "zaporizhzhia": {
-   "checked": "07:26 01.01.2027",
-   "via": "outage-data-ua",
-   "hash": "228ad105dea81903",
-   "changed": "06:57 01.01.2027"
+   "checked": "07:31 01.01.2027",
+   "via": "Світлобот",
+   "hash": "716de86c0a86eeb6",
+   "changed": "07:31 01.01.2027"
   },
   "sumy": {
    "checked": "07:21 01.01.2027",
@@ -135,7 +135,10 @@
   }
  },
  "stale": [],
- "checked": "07:27 01.01.2027",
- "ts": 1798781279,
- "log": []
+ "checked": "07:32 01.01.2027",
+ "ts": 1798781528,
+ "log": [
+  "zaporizhzhia: Світлобот свіжіший за outage-data-ua",
+  "zhytomyr: Світлобот свіжіший за outage-data-ua"
+ ]
 }
