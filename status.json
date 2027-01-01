@@ -20,7 +20,7 @@
    "changed": "08:02 01.01.2027"
   },
   "dnipro": {
-   "checked": "08:02 01.01.2027",
+   "checked": "08:07 01.01.2027",
    "via": "own",
    "hash": "7c7ee0dae19aec1f",
    "changed": "00:02 01.01.2027"
@@ -80,13 +80,13 @@
    "changed": "08:06 01.01.2027"
   },
   "khmelnytskyi": {
-   "checked": "07:58 01.01.2027",
+   "checked": "08:07 01.01.2027",
    "via": "own",
-   "hash": "ea6bf2543a4c173b",
-   "changed": "00:03 01.01.2027"
+   "hash": "28078750ac0f091a",
+   "changed": "08:07 01.01.2027"
   },
   "kharkiv": {
-   "checked": "07:58 01.01.2027",
+   "checked": "08:07 01.01.2027",
    "via": "OE_OUTAGE_DATA",
    "hash": "81a6b9f95aea5aad",
    "changed": "00:06 01.01.2027"
@@ -135,12 +135,11 @@
   }
  },
  "stale": [],
- "checked": "08:07 01.01.2027",
- "ts": 1798783626,
+ "checked": "08:08 01.01.2027",
+ "ts": 1798783682,
  "log": [
-  "odesa: outage-data-ua без графіка на сьогодні",
-  "odesa: Світлобот без графіка на сьогодні",
-  "chernivtsi: outage-data-ua без графіка на сьогодні",
-  "chernivtsi: Світлобот без графіка на сьогодні"
+  "khmelnytskyi: outage-data-ua без графіка на сьогодні",
+  "khmelnytskyi: OE_OUTAGE_DATA без графіка на сьогодні",
+  "khmelnytskyi: Світлобот без графіка на сьогодні"
  ]
 }
