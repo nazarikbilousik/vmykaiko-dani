@@ -2,34 +2,34 @@
  "live": true,
  "regions": {
   "cherkasy": {
-   "checked": "11:11 01.01.2027",
+   "checked": "11:20 01.01.2027",
    "via": "own",
    "hash": "827d27df3993ac54",
    "changed": "11:02 01.01.2027"
   },
   "lviv": {
-   "checked": "11:10 01.01.2027",
+   "checked": "11:20 01.01.2027",
    "via": "own",
    "hash": "3c68c2faf35da5b6",
    "changed": "08:01 01.01.2027"
   },
   "volyn": {
-   "checked": "11:12 01.01.2027",
+   "checked": "11:22 01.01.2027",
    "via": "own",
    "hash": "a843f4c4b68eb6e8",
    "changed": "08:02 01.01.2027"
   },
   "dnipro": {
-   "checked": "11:17 01.01.2027",
+   "checked": "11:22 01.01.2027",
    "via": "own",
    "hash": "7c7ee0dae19aec1f",
    "changed": "00:02 01.01.2027"
   },
   "poltava": {
-   "checked": "11:19 01.01.2027",
+   "checked": "11:23 01.01.2027",
    "via": "outage-data-ua",
-   "hash": "75297a02f3df5dbe",
-   "changed": "09:58 01.01.2027"
+   "hash": "d586c8b8d0d73dce",
+   "changed": "11:23 01.01.2027"
   },
   "rivne": {
    "checked": "11:13 01.01.2027",
@@ -38,7 +38,7 @@
    "changed": "08:04 01.01.2027"
   },
   "frankivsk": {
-   "checked": "11:12 01.01.2027",
+   "checked": "11:22 01.01.2027",
    "via": "OE_OUTAGE_DATA",
    "hash": "13b0e3a35130c78b",
    "changed": "08:02 01.01.2027"
@@ -104,40 +104,38 @@
    "changed": "11:03 01.01.2027"
   },
   "kirovohrad": {
-   "checked": "11:09 01.01.2027",
+   "checked": "11:20 01.01.2027",
    "via": "own",
    "hash": "b8bd44727839ce21",
    "changed": "07:59 01.01.2027"
   },
   "zaporizhzhia": {
-   "checked": "11:09 01.01.2027",
+   "checked": "11:20 01.01.2027",
    "via": "outage-data-ua",
    "hash": "a33c4a9e4efca1ea",
    "changed": "08:58 01.01.2027"
   },
   "sumy": {
-   "checked": "11:19 01.01.2027",
-   "via": "Світлобот",
-   "hash": "9ce840bf5d3b3897",
-   "changed": "11:19 01.01.2027"
+   "checked": "11:23 01.01.2027",
+   "via": "outage-data-ua",
+   "hash": "812270dd4f05fb8a",
+   "changed": "11:23 01.01.2027"
   },
   "kyiv": {
-   "checked": "11:16 01.01.2027",
+   "checked": "11:21 01.01.2027",
    "via": "own",
    "hash": "e27e6d87a3c9835b",
    "changed": "00:02 01.01.2027"
   },
   "ternopil": {
-   "checked": "11:11 01.01.2027",
+   "checked": "11:21 01.01.2027",
    "via": "own",
    "hash": "52a2a6c170c4afc7",
    "changed": "08:01 01.01.2027"
   }
  },
  "stale": [],
- "checked": "11:20 01.01.2027",
- "ts": 1798795204,
- "log": [
-  "sumy: Світлобот свіжіший за outage-data-ua"
- ]
+ "checked": "11:24 01.01.2027",
+ "ts": 1798795441,
+ "log": []
 }
