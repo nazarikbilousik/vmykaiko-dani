@@ -26,13 +26,13 @@
    "changed": "00:02 01.01.2027"
   },
   "poltava": {
-   "checked": "19:01 01.01.2027",
+   "checked": "19:04 01.01.2027",
    "via": "outage-data-ua",
    "hash": "14358444d29c63ab",
    "changed": "19:01 01.01.2027"
   },
   "rivne": {
-   "checked": "18:53 01.01.2027",
+   "checked": "19:07 01.01.2027",
    "via": "own",
    "hash": "dc567adc68bc07ed",
    "changed": "08:04 01.01.2027"
@@ -44,13 +44,13 @@
    "changed": "08:02 01.01.2027"
   },
   "mykolaiv": {
-   "checked": "18:54 01.01.2027",
+   "checked": "19:04 01.01.2027",
    "via": "own",
    "hash": "ef4dc9672ed03d02",
    "changed": "00:05 01.01.2027"
   },
   "vinnytsia": {
-   "checked": "18:54 01.01.2027",
+   "checked": "19:04 01.01.2027",
    "via": "own",
    "hash": "ccdbc519f83288f1",
    "changed": "08:04 01.01.2027"
@@ -62,19 +62,19 @@
    "changed": "12:17 01.01.2027"
   },
   "kyivobl": {
-   "checked": "18:55 01.01.2027",
+   "checked": "19:05 01.01.2027",
    "via": "outage-data-ua",
    "hash": "b71c510d20005f51",
    "changed": "18:17 01.01.2027"
   },
   "chernivtsi": {
-   "checked": "18:56 01.01.2027",
+   "checked": "19:06 01.01.2027",
    "via": "own",
    "hash": "907b67c269cdec05",
    "changed": "08:06 01.01.2027"
   },
   "odesa": {
-   "checked": "18:56 01.01.2027",
+   "checked": "19:06 01.01.2027",
    "via": "own",
    "hash": "dea0c653a088364a",
    "changed": "08:06 01.01.2027"
@@ -116,13 +116,13 @@
    "changed": "16:47 01.01.2027"
   },
   "sumy": {
-   "checked": "19:02 01.01.2027",
+   "checked": "19:08 01.01.2027",
    "via": "outage-data-ua",
-   "hash": "812270dd4f05fb8a",
-   "changed": "11:23 01.01.2027"
+   "hash": "13df3e56b9f48e99",
+   "changed": "19:08 01.01.2027"
   },
   "kyiv": {
-   "checked": "19:02 01.01.2027",
+   "checked": "19:06 01.01.2027",
    "via": "own",
    "hash": "e27e6d87a3c9835b",
    "changed": "00:02 01.01.2027"
@@ -137,7 +137,12 @@
  "stale": [
   "zakarpattia"
  ],
- "checked": "19:03 01.01.2027",
- "ts": 1798823040,
- "log": []
+ "checked": "19:08 01.01.2027",
+ "ts": 1798823320,
+ "log": [
+  "rivne: власне джерело без графіка на сьогодні",
+  "rivne: outage-data-ua без графіка на сьогодні",
+  "rivne: OE_OUTAGE_DATA без графіка на сьогодні",
+  "rivne: Світлобот без графіка на сьогодні"
+ ]
 }
