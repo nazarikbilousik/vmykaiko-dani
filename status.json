@@ -44,37 +44,37 @@
    "changed": "08:02 01.01.2027"
   },
   "mykolaiv": {
-   "checked": "11:14 01.01.2027",
+   "checked": "11:25 01.01.2027",
    "via": "own",
    "hash": "ef4dc9672ed03d02",
    "changed": "00:05 01.01.2027"
   },
   "vinnytsia": {
-   "checked": "11:14 01.01.2027",
+   "checked": "11:25 01.01.2027",
    "via": "own",
    "hash": "ccdbc519f83288f1",
    "changed": "08:04 01.01.2027"
   },
   "zakarpattia": {
-   "checked": "11:15 01.01.2027",
+   "checked": "11:25 01.01.2027",
    "via": "own",
    "hash": "67270ac7c0b0fc38",
    "changed": "08:05 01.01.2027"
   },
   "kyivobl": {
-   "checked": "11:15 01.01.2027",
+   "checked": "11:27 01.01.2027",
    "via": "outage-data-ua",
-   "hash": "242ecbcf1f715b26",
-   "changed": "10:47 01.01.2027"
+   "hash": "eef24ea914b7e2c6",
+   "changed": "11:27 01.01.2027"
   },
   "chernivtsi": {
-   "checked": "11:16 01.01.2027",
+   "checked": "11:26 01.01.2027",
    "via": "own",
    "hash": "907b67c269cdec05",
    "changed": "08:06 01.01.2027"
   },
   "odesa": {
-   "checked": "11:16 01.01.2027",
+   "checked": "11:26 01.01.2027",
    "via": "own",
    "hash": "dea0c653a088364a",
    "changed": "08:06 01.01.2027"
@@ -110,10 +110,10 @@
    "changed": "07:59 01.01.2027"
   },
   "zaporizhzhia": {
-   "checked": "11:20 01.01.2027",
+   "checked": "11:27 01.01.2027",
    "via": "outage-data-ua",
-   "hash": "a33c4a9e4efca1ea",
-   "changed": "08:58 01.01.2027"
+   "hash": "e6bba44e24a7eb0e",
+   "changed": "11:27 01.01.2027"
   },
   "sumy": {
    "checked": "11:23 01.01.2027",
@@ -122,7 +122,7 @@
    "changed": "11:23 01.01.2027"
   },
   "kyiv": {
-   "checked": "11:21 01.01.2027",
+   "checked": "11:26 01.01.2027",
    "via": "own",
    "hash": "e27e6d87a3c9835b",
    "changed": "00:02 01.01.2027"
@@ -135,7 +135,7 @@
   }
  },
  "stale": [],
- "checked": "11:24 01.01.2027",
- "ts": 1798795499,
+ "checked": "11:28 01.01.2027",
+ "ts": 1798795681,
  "log": []
 }
