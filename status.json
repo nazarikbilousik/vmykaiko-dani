@@ -28,11 +28,11 @@
   "poltava": {
    "checked": "22:24 01.01.2027",
    "via": "outage-data-ua",
-   "hash": "4b039a460e961804",
+   "hash": "32f42f4990e1d1f4",
    "changed": "22:24 01.01.2027"
   },
   "rivne": {
-   "checked": "22:14 01.01.2027",
+   "checked": "22:24 01.01.2027",
    "via": "own",
    "hash": "dc567adc68bc07ed",
    "changed": "08:04 01.01.2027"
@@ -138,9 +138,6 @@
   "zakarpattia"
  ],
  "checked": "22:24 01.01.2027",
- "ts": 1798835042,
- "log": [
-  "volyn: outage-data-ua без графіка на сьогодні",
-  "volyn: Світлобот без графіка на сьогодні"
- ]
+ "ts": 1798835099,
+ "log": []
 }
