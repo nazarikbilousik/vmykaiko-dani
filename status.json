@@ -92,25 +92,25 @@
    "changed": "00:06 01.01.2027"
   },
   "chernihiv": {
-   "checked": "08:48 01.01.2027",
+   "checked": "08:59 01.01.2027",
    "via": "OE_OUTAGE_DATA",
    "hash": "7269422980bc6192",
    "changed": "00:09 01.01.2027"
   },
   "zhytomyr": {
-   "checked": "08:48 01.01.2027",
+   "checked": "08:59 01.01.2027",
    "via": "outage-data-ua",
    "hash": "f9d4e477b4e1aeab",
    "changed": "08:37 01.01.2027"
   },
   "kirovohrad": {
-   "checked": "08:49 01.01.2027",
+   "checked": "08:59 01.01.2027",
    "via": "own",
    "hash": "b8bd44727839ce21",
    "changed": "07:59 01.01.2027"
   },
   "zaporizhzhia": {
-   "checked": "08:58 01.01.2027",
+   "checked": "09:00 01.01.2027",
    "via": "outage-data-ua",
    "hash": "a33c4a9e4efca1ea",
    "changed": "08:58 01.01.2027"
@@ -135,7 +135,7 @@
   }
  },
  "stale": [],
- "checked": "08:58 01.01.2027",
- "ts": 1798786740,
+ "checked": "09:00 01.01.2027",
+ "ts": 1798786859,
  "log": []
 }
