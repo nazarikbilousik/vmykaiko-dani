@@ -92,10 +92,10 @@
    "changed": "19:42 01.01.2027"
   },
   "chernihiv": {
-   "checked": "23:58 01.01.2027",
+   "checked": "00:00 02.01.2027",
    "via": "OE_OUTAGE_DATA",
-   "hash": "5f734fde03431caa",
-   "changed": "20:22 01.01.2027"
+   "hash": "f60f1612f09fb538",
+   "changed": "00:00 02.01.2027"
   },
   "zhytomyr": {
    "checked": "23:58 01.01.2027",
@@ -138,8 +138,8 @@
   "zakarpattia"
  ],
  "checked": "00:00 02.01.2027",
- "ts": 1798840803,
+ "ts": 1798840858,
  "log": [
-  "kirovohrad: Світлобот свіжіший за outage-data-ua"
+  "chernihiv: outage-data-ua без графіка на сьогодні"
  ]
 }
