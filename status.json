@@ -14,13 +14,13 @@
    "changed": "08:01 01.01.2027"
   },
   "volyn": {
-   "checked": "18:52 01.01.2027",
+   "checked": "19:02 01.01.2027",
    "via": "own",
    "hash": "a843f4c4b68eb6e8",
    "changed": "08:02 01.01.2027"
   },
   "dnipro": {
-   "checked": "18:58 01.01.2027",
+   "checked": "19:02 01.01.2027",
    "via": "own",
    "hash": "7c7ee0dae19aec1f",
    "changed": "00:02 01.01.2027"
@@ -38,7 +38,7 @@
    "changed": "08:04 01.01.2027"
   },
   "frankivsk": {
-   "checked": "18:52 01.01.2027",
+   "checked": "19:02 01.01.2027",
    "via": "OE_OUTAGE_DATA",
    "hash": "13b0e3a35130c78b",
    "changed": "08:02 01.01.2027"
@@ -98,10 +98,10 @@
    "changed": "00:09 01.01.2027"
   },
   "zhytomyr": {
-   "checked": "19:01 01.01.2027",
+   "checked": "19:03 01.01.2027",
    "via": "outage-data-ua",
-   "hash": "a6d56a783c5c190b",
-   "changed": "18:57 01.01.2027"
+   "hash": "334e7d3d4facb1a5",
+   "changed": "19:03 01.01.2027"
   },
   "kirovohrad": {
    "checked": "18:59 01.01.2027",
@@ -116,19 +116,19 @@
    "changed": "16:47 01.01.2027"
   },
   "sumy": {
-   "checked": "18:52 01.01.2027",
+   "checked": "19:02 01.01.2027",
    "via": "outage-data-ua",
    "hash": "812270dd4f05fb8a",
    "changed": "11:23 01.01.2027"
   },
   "kyiv": {
-   "checked": "18:56 01.01.2027",
+   "checked": "19:02 01.01.2027",
    "via": "own",
    "hash": "e27e6d87a3c9835b",
    "changed": "00:02 01.01.2027"
   },
   "ternopil": {
-   "checked": "18:52 01.01.2027",
+   "checked": "19:02 01.01.2027",
    "via": "own",
    "hash": "52a2a6c170c4afc7",
    "changed": "08:01 01.01.2027"
@@ -137,7 +137,7 @@
  "stale": [
   "zakarpattia"
  ],
- "checked": "19:02 01.01.2027",
- "ts": 1798822920,
+ "checked": "19:03 01.01.2027",
+ "ts": 1798823040,
  "log": []
 }
