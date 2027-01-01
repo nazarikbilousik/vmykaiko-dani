@@ -20,16 +20,16 @@
    "changed": "08:02 01.01.2027"
   },
   "dnipro": {
-   "checked": "23:02 01.01.2027",
+   "checked": "23:08 01.01.2027",
    "via": "own",
    "hash": "a4e6d8456343814a",
    "changed": "21:15 01.01.2027"
   },
   "poltava": {
-   "checked": "23:07 01.01.2027",
+   "checked": "23:10 01.01.2027",
    "via": "outage-data-ua",
-   "hash": "10dfdce8f6907e7a",
-   "changed": "23:07 01.01.2027"
+   "hash": "c842952a34d2b7c2",
+   "changed": "23:10 01.01.2027"
   },
   "rivne": {
    "checked": "23:07 01.01.2027",
@@ -80,37 +80,37 @@
    "changed": "08:06 01.01.2027"
   },
   "khmelnytskyi": {
-   "checked": "22:58 01.01.2027",
+   "checked": "23:08 01.01.2027",
    "via": "own",
    "hash": "28078750ac0f091a",
    "changed": "08:07 01.01.2027"
   },
   "kharkiv": {
-   "checked": "22:58 01.01.2027",
+   "checked": "23:08 01.01.2027",
    "via": "OE_OUTAGE_DATA",
    "hash": "eef03ed2771897ab",
    "changed": "19:42 01.01.2027"
   },
   "chernihiv": {
-   "checked": "22:58 01.01.2027",
+   "checked": "23:08 01.01.2027",
    "via": "OE_OUTAGE_DATA",
    "hash": "5f734fde03431caa",
    "changed": "20:22 01.01.2027"
   },
   "zhytomyr": {
-   "checked": "23:03 01.01.2027",
+   "checked": "23:08 01.01.2027",
    "via": "outage-data-ua",
    "hash": "3b167957af298e58",
    "changed": "23:03 01.01.2027"
   },
   "kirovohrad": {
-   "checked": "22:59 01.01.2027",
+   "checked": "23:09 01.01.2027",
    "via": "Світлобот",
    "hash": "feca517e662b7310",
    "changed": "20:51 01.01.2027"
   },
   "zaporizhzhia": {
-   "checked": "22:59 01.01.2027",
+   "checked": "23:09 01.01.2027",
    "via": "outage-data-ua",
    "hash": "b3bcc845a1dbbe21",
    "changed": "20:27 01.01.2027"
@@ -137,12 +137,7 @@
  "stale": [
   "zakarpattia"
  ],
- "checked": "23:08 01.01.2027",
- "ts": 1798837720,
- "log": [
-  "rivne: власне джерело без графіка на сьогодні",
-  "rivne: outage-data-ua без графіка на сьогодні",
-  "rivne: OE_OUTAGE_DATA без графіка на сьогодні",
-  "rivne: Світлобот без графіка на сьогодні"
- ]
+ "checked": "23:10 01.01.2027",
+ "ts": 1798837859,
+ "log": []
 }
