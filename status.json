@@ -2,13 +2,13 @@
  "live": true,
  "regions": {
   "cherkasy": {
-   "checked": "09:20 01.01.2027",
+   "checked": "09:30 01.01.2027",
    "via": "own",
    "hash": "15cbae558c1f2ebe",
    "changed": "00:07 01.01.2027"
   },
   "lviv": {
-   "checked": "09:20 01.01.2027",
+   "checked": "09:30 01.01.2027",
    "via": "own",
    "hash": "3c68c2faf35da5b6",
    "changed": "08:01 01.01.2027"
@@ -20,7 +20,7 @@
    "changed": "08:02 01.01.2027"
   },
   "dnipro": {
-   "checked": "09:23 01.01.2027",
+   "checked": "09:28 01.01.2027",
    "via": "own",
    "hash": "7c7ee0dae19aec1f",
    "changed": "00:02 01.01.2027"
@@ -80,37 +80,37 @@
    "changed": "08:06 01.01.2027"
   },
   "khmelnytskyi": {
-   "checked": "09:17 01.01.2027",
+   "checked": "09:28 01.01.2027",
    "via": "own",
    "hash": "28078750ac0f091a",
    "changed": "08:07 01.01.2027"
   },
   "kharkiv": {
-   "checked": "09:17 01.01.2027",
+   "checked": "09:28 01.01.2027",
    "via": "OE_OUTAGE_DATA",
    "hash": "81a6b9f95aea5aad",
    "changed": "00:06 01.01.2027"
   },
   "chernihiv": {
-   "checked": "09:18 01.01.2027",
+   "checked": "09:28 01.01.2027",
    "via": "OE_OUTAGE_DATA",
    "hash": "7269422980bc6192",
    "changed": "00:09 01.01.2027"
   },
   "zhytomyr": {
-   "checked": "09:22 01.01.2027",
-   "via": "outage-data-ua",
-   "hash": "5f7c2374445d93c5",
-   "changed": "09:22 01.01.2027"
+   "checked": "09:31 01.01.2027",
+   "via": "Світлобот",
+   "hash": "689a62e91871fda0",
+   "changed": "09:31 01.01.2027"
   },
   "kirovohrad": {
-   "checked": "09:19 01.01.2027",
+   "checked": "09:29 01.01.2027",
    "via": "own",
    "hash": "b8bd44727839ce21",
    "changed": "07:59 01.01.2027"
   },
   "zaporizhzhia": {
-   "checked": "09:19 01.01.2027",
+   "checked": "09:29 01.01.2027",
    "via": "outage-data-ua",
    "hash": "a33c4a9e4efca1ea",
    "changed": "08:58 01.01.2027"
@@ -135,7 +135,9 @@
   }
  },
  "stale": [],
- "checked": "09:27 01.01.2027",
- "ts": 1798788479,
- "log": []
+ "checked": "09:32 01.01.2027",
+ "ts": 1798788722,
+ "log": [
+  "zhytomyr: Світлобот свіжіший за outage-data-ua"
+ ]
 }
