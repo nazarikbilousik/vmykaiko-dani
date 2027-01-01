@@ -4,9 +4,9 @@
  "demo": false,
  "days": [
   {
-   "date": "01.01.2027",
+   "date": "02.01.2027",
    "asOf": null,
-   "status": "Quiet",
+   "status": "Waiting",
    "groups": {
     "1": [],
     "2": [],
@@ -23,5 +23,5 @@
    }
   }
  ],
- "updated": "08:06 01.01.2027"
+ "updated": "00:01 02.01.2027"
 }
