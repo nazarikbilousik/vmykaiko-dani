@@ -2,10 +2,10 @@
  "live": true,
  "regions": {
   "cherkasy": {
-   "checked": "00:01 02.01.2027",
+   "checked": "00:06 02.01.2027",
    "via": "own",
-   "hash": "5aab84bd1beae998",
-   "changed": "00:01 02.01.2027"
+   "hash": "b8dd66be03bbbcb7",
+   "changed": "00:06 02.01.2027"
   },
   "lviv": {
    "checked": "00:03 02.01.2027",
@@ -68,7 +68,7 @@
    "changed": "00:06 02.01.2027"
   },
   "chernivtsi": {
-   "checked": "00:01 02.01.2027",
+   "checked": "00:07 02.01.2027",
    "via": "own",
    "hash": "0a3def5518b2eb2b",
    "changed": "00:01 02.01.2027"
@@ -104,10 +104,10 @@
    "changed": "00:06 02.01.2027"
   },
   "kirovohrad": {
-   "checked": "23:59 01.01.2027",
-   "via": "Світлобот",
-   "hash": "845ca232435bd0e7",
-   "changed": "23:59 01.01.2027"
+   "checked": "00:06 02.01.2027",
+   "via": "own",
+   "hash": "dffd78892157a227",
+   "changed": "00:06 02.01.2027"
   },
   "zaporizhzhia": {
    "checked": "00:05 02.01.2027",
@@ -135,11 +135,10 @@
   }
  },
  "stale": [],
- "checked": "00:06 02.01.2027",
- "ts": 1798841176,
+ "checked": "00:07 02.01.2027",
+ "ts": 1798841226,
  "log": [
-  "zakarpattia: outage-data-ua без графіка на сьогодні",
-  "zakarpattia: OE_OUTAGE_DATA без графіка на сьогодні",
-  "zakarpattia: Світлобот без графіка на сьогодні"
+  "chernivtsi: outage-data-ua без графіка на сьогодні",
+  "chernivtsi: Світлобот без графіка на сьогодні"
  ]
 }
