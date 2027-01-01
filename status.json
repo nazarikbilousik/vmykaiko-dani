@@ -14,13 +14,13 @@
    "changed": "00:01 02.01.2027"
   },
   "volyn": {
-   "checked": "23:52 01.01.2027",
+   "checked": "00:03 02.01.2027",
    "via": "own",
-   "hash": "a843f4c4b68eb6e8",
-   "changed": "08:02 01.01.2027"
+   "hash": "5f1039cd2a1cfcd7",
+   "changed": "00:03 02.01.2027"
   },
   "dnipro": {
-   "checked": "00:02 02.01.2027",
+   "checked": "00:03 02.01.2027",
    "via": "own",
    "hash": "87f3ca013960ec4c",
    "changed": "00:02 02.01.2027"
@@ -38,7 +38,7 @@
    "changed": "08:04 01.01.2027"
   },
   "frankivsk": {
-   "checked": "00:02 02.01.2027",
+   "checked": "00:03 02.01.2027",
    "via": "own",
    "hash": "f6d47a91f81a0fe9",
    "changed": "00:02 02.01.2027"
@@ -138,14 +138,12 @@
   "zakarpattia"
  ],
  "checked": "00:03 02.01.2027",
- "ts": 1798840986,
+ "ts": 1798840995,
  "log": [
-  "khmelnytskyi: outage-data-ua без графіка на сьогодні",
-  "khmelnytskyi: OE_OUTAGE_DATA без графіка на сьогодні",
-  "khmelnytskyi: Світлобот без графіка на сьогодні",
-  "lviv: власне джерело без графіка на сьогодні",
-  "lviv: outage-data-ua без графіка на сьогодні",
-  "lviv: OE_OUTAGE_DATA без графіка на сьогодні",
-  "lviv: Світлобот без графіка на сьогодні"
+  "volyn: outage-data-ua без графіка на сьогодні",
+  "volyn: Світлобот без графіка на сьогодні",
+  "frankivsk: outage-data-ua без графіка на сьогодні",
+  "frankivsk: OE_OUTAGE_DATA без графіка на сьогодні",
+  "frankivsk: Світлобот без графіка на сьогодні"
  ]
 }
