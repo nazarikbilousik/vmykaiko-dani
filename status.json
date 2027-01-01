@@ -26,13 +26,13 @@
    "changed": "00:02 01.01.2027"
   },
   "poltava": {
-   "checked": "10:23 01.01.2027",
+   "checked": "10:34 01.01.2027",
    "via": "outage-data-ua",
    "hash": "75297a02f3df5dbe",
    "changed": "09:58 01.01.2027"
   },
   "rivne": {
-   "checked": "10:32 01.01.2027",
+   "checked": "10:34 01.01.2027",
    "via": "own",
    "hash": "dc567adc68bc07ed",
    "changed": "08:04 01.01.2027"
@@ -44,37 +44,37 @@
    "changed": "08:02 01.01.2027"
   },
   "mykolaiv": {
-   "checked": "10:24 01.01.2027",
+   "checked": "10:34 01.01.2027",
    "via": "own",
    "hash": "ef4dc9672ed03d02",
    "changed": "00:05 01.01.2027"
   },
   "vinnytsia": {
-   "checked": "10:24 01.01.2027",
+   "checked": "10:34 01.01.2027",
    "via": "own",
    "hash": "ccdbc519f83288f1",
    "changed": "08:04 01.01.2027"
   },
   "zakarpattia": {
-   "checked": "10:25 01.01.2027",
+   "checked": "10:35 01.01.2027",
    "via": "own",
    "hash": "67270ac7c0b0fc38",
    "changed": "08:05 01.01.2027"
   },
   "kyivobl": {
-   "checked": "10:25 01.01.2027",
+   "checked": "10:35 01.01.2027",
    "via": "outage-data-ua",
    "hash": "1996bd1ee7a7da5a",
    "changed": "10:03 01.01.2027"
   },
   "chernivtsi": {
-   "checked": "10:26 01.01.2027",
+   "checked": "10:36 01.01.2027",
    "via": "own",
    "hash": "907b67c269cdec05",
    "changed": "08:06 01.01.2027"
   },
   "odesa": {
-   "checked": "10:26 01.01.2027",
+   "checked": "10:36 01.01.2027",
    "via": "own",
    "hash": "dea0c653a088364a",
    "changed": "08:06 01.01.2027"
@@ -98,10 +98,10 @@
    "changed": "00:09 01.01.2027"
   },
   "zhytomyr": {
-   "checked": "10:33 01.01.2027",
-   "via": "OE_OUTAGE_DATA",
-   "hash": "b39d55173b16d863",
-   "changed": "10:33 01.01.2027"
+   "checked": "10:37 01.01.2027",
+   "via": "outage-data-ua",
+   "hash": "e6cf2e8ab7d42ad7",
+   "changed": "10:37 01.01.2027"
   },
   "kirovohrad": {
    "checked": "10:29 01.01.2027",
@@ -122,7 +122,7 @@
    "changed": "00:09 01.01.2027"
   },
   "kyiv": {
-   "checked": "10:31 01.01.2027",
+   "checked": "10:36 01.01.2027",
    "via": "own",
    "hash": "e27e6d87a3c9835b",
    "changed": "00:02 01.01.2027"
@@ -135,7 +135,7 @@
   }
  },
  "stale": [],
- "checked": "10:33 01.01.2027",
- "ts": 1798792439,
+ "checked": "10:37 01.01.2027",
+ "ts": 1798792679,
  "log": []
 }

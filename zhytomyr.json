@@ -1,7 +1,7 @@
 {
  "city": "zhytomyr",
  "source": "Житомиробленерго",
- "via": "OE_OUTAGE_DATA",
+ "via": "outage-data-ua",
  "demo": false,
  "days": [
   {
@@ -101,5 +101,5 @@
    }
   }
  ],
- "updated": "10:33 01.01.2027"
+ "updated": "10:37 01.01.2027"
 }
