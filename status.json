@@ -2,13 +2,13 @@
  "live": true,
  "regions": {
   "cherkasy": {
-   "checked": "23:30 01.01.2027",
+   "checked": "23:40 01.01.2027",
    "via": "own",
    "hash": "004a3f6657cf2c44",
    "changed": "19:36 01.01.2027"
   },
   "lviv": {
-   "checked": "23:30 01.01.2027",
+   "checked": "23:40 01.01.2027",
    "via": "own",
    "hash": "3c68c2faf35da5b6",
    "changed": "08:01 01.01.2027"
@@ -62,7 +62,7 @@
    "changed": "12:17 01.01.2027"
   },
   "kyivobl": {
-   "checked": "23:35 01.01.2027",
+   "checked": "23:41 01.01.2027",
    "via": "outage-data-ua",
    "hash": "561f7024eb545d48",
    "changed": "19:27 01.01.2027"
@@ -104,13 +104,13 @@
    "changed": "23:35 01.01.2027"
   },
   "kirovohrad": {
-   "checked": "23:39 01.01.2027",
+   "checked": "23:41 01.01.2027",
    "via": "Світлобот",
-   "hash": "6b8b8aa06331a0e7",
-   "changed": "23:39 01.01.2027"
+   "hash": "2ade20127664995f",
+   "changed": "23:41 01.01.2027"
   },
   "zaporizhzhia": {
-   "checked": "23:35 01.01.2027",
+   "checked": "23:42 01.01.2027",
    "via": "outage-data-ua",
    "hash": "d08305f94dcc74bb",
    "changed": "23:34 01.01.2027"
@@ -137,8 +137,8 @@
  "stale": [
   "zakarpattia"
  ],
- "checked": "23:40 01.01.2027",
- "ts": 1798839602,
+ "checked": "23:42 01.01.2027",
+ "ts": 1798839725,
  "log": [
   "kirovohrad: Світлобот свіжіший за outage-data-ua"
  ]
