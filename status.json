@@ -26,13 +26,13 @@
    "changed": "21:15 01.01.2027"
   },
   "poltava": {
-   "checked": "23:23 01.01.2027",
+   "checked": "23:34 01.01.2027",
    "via": "outage-data-ua",
    "hash": "c842952a34d2b7c2",
    "changed": "23:10 01.01.2027"
   },
   "rivne": {
-   "checked": "23:33 01.01.2027",
+   "checked": "23:34 01.01.2027",
    "via": "own",
    "hash": "dc567adc68bc07ed",
    "changed": "08:04 01.01.2027"
@@ -62,7 +62,7 @@
    "changed": "12:17 01.01.2027"
   },
   "kyivobl": {
-   "checked": "23:25 01.01.2027",
+   "checked": "23:35 01.01.2027",
    "via": "outage-data-ua",
    "hash": "561f7024eb545d48",
    "changed": "19:27 01.01.2027"
@@ -98,10 +98,10 @@
    "changed": "20:22 01.01.2027"
   },
   "zhytomyr": {
-   "checked": "23:28 01.01.2027",
+   "checked": "23:35 01.01.2027",
    "via": "outage-data-ua",
-   "hash": "3b167957af298e58",
-   "changed": "23:03 01.01.2027"
+   "hash": "c2ba22928c41d03f",
+   "changed": "23:35 01.01.2027"
   },
   "kirovohrad": {
    "checked": "23:29 01.01.2027",
@@ -137,12 +137,7 @@
  "stale": [
   "zakarpattia"
  ],
- "checked": "23:34 01.01.2027",
- "ts": 1798839265,
- "log": [
-  "rivne: власне джерело без графіка на сьогодні",
-  "rivne: outage-data-ua без графіка на сьогодні",
-  "rivne: OE_OUTAGE_DATA без графіка на сьогодні",
-  "rivne: Світлобот без графіка на сьогодні"
- ]
+ "checked": "23:35 01.01.2027",
+ "ts": 1798839315,
+ "log": []
 }
