@@ -14,7 +14,7 @@
    "changed": "00:01 02.01.2027"
   },
   "volyn": {
-   "checked": "00:03 02.01.2027",
+   "checked": "00:05 02.01.2027",
    "via": "own",
    "hash": "5f1039cd2a1cfcd7",
    "changed": "00:03 02.01.2027"
@@ -98,10 +98,10 @@
    "changed": "00:00 02.01.2027"
   },
   "zhytomyr": {
-   "checked": "23:58 01.01.2027",
+   "checked": "00:06 02.01.2027",
    "via": "outage-data-ua",
-   "hash": "5fef427285883ea8",
-   "changed": "23:43 01.01.2027"
+   "hash": "da6bc216bbe2d27b",
+   "changed": "00:06 02.01.2027"
   },
   "kirovohrad": {
    "checked": "23:59 01.01.2027",
@@ -110,10 +110,10 @@
    "changed": "23:59 01.01.2027"
   },
   "zaporizhzhia": {
-   "checked": "23:59 01.01.2027",
+   "checked": "00:05 02.01.2027",
    "via": "outage-data-ua",
-   "hash": "204d5ca269fd3da3",
-   "changed": "23:59 01.01.2027"
+   "hash": "358f48ce508d057b",
+   "changed": "00:05 02.01.2027"
   },
   "sumy": {
    "checked": "00:02 02.01.2027",
@@ -137,10 +137,10 @@
  "stale": [
   "zakarpattia"
  ],
- "checked": "00:05 02.01.2027",
- "ts": 1798841110,
+ "checked": "00:06 02.01.2027",
+ "ts": 1798841166,
  "log": [
-  "vinnytsia: gpv-voe-vinnytsia без графіка на сьогодні",
-  "vinnytsia: Світлобот без графіка на сьогодні"
+  "volyn: outage-data-ua без графіка на сьогодні",
+  "volyn: Світлобот без графіка на сьогодні"
  ]
 }
