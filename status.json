@@ -26,13 +26,13 @@
    "changed": "00:02 01.01.2027"
   },
   "poltava": {
-   "checked": "19:34 01.01.2027",
+   "checked": "19:37 01.01.2027",
    "via": "outage-data-ua",
-   "hash": "14358444d29c63ab",
-   "changed": "19:01 01.01.2027"
+   "hash": "dcbcfac68e080d43",
+   "changed": "19:37 01.01.2027"
   },
   "rivne": {
-   "checked": "19:34 01.01.2027",
+   "checked": "19:38 01.01.2027",
    "via": "own",
    "hash": "dc567adc68bc07ed",
    "changed": "08:04 01.01.2027"
@@ -68,13 +68,13 @@
    "changed": "19:27 01.01.2027"
   },
   "chernivtsi": {
-   "checked": "19:26 01.01.2027",
+   "checked": "19:37 01.01.2027",
    "via": "own",
    "hash": "907b67c269cdec05",
    "changed": "08:06 01.01.2027"
   },
   "odesa": {
-   "checked": "19:26 01.01.2027",
+   "checked": "19:37 01.01.2027",
    "via": "own",
    "hash": "dea0c653a088364a",
    "changed": "08:06 01.01.2027"
@@ -86,10 +86,10 @@
    "changed": "08:07 01.01.2027"
   },
   "kharkiv": {
-   "checked": "19:36 01.01.2027",
-   "via": "OE_OUTAGE_DATA",
-   "hash": "89bd765f26eed727",
-   "changed": "19:36 01.01.2027"
+   "checked": "19:37 01.01.2027",
+   "via": "outage-data-ua",
+   "hash": "0ab92d6fb1adde54",
+   "changed": "19:37 01.01.2027"
   },
   "chernihiv": {
    "checked": "19:28 01.01.2027",
@@ -122,7 +122,7 @@
    "changed": "19:08 01.01.2027"
   },
   "kyiv": {
-   "checked": "19:31 01.01.2027",
+   "checked": "19:37 01.01.2027",
    "via": "own",
    "hash": "e27e6d87a3c9835b",
    "changed": "00:02 01.01.2027"
@@ -137,7 +137,12 @@
  "stale": [
   "zakarpattia"
  ],
- "checked": "19:37 01.01.2027",
- "ts": 1798825021,
- "log": []
+ "checked": "19:38 01.01.2027",
+ "ts": 1798825122,
+ "log": [
+  "rivne: власне джерело без графіка на сьогодні",
+  "rivne: outage-data-ua без графіка на сьогодні",
+  "rivne: OE_OUTAGE_DATA без графіка на сьогодні",
+  "rivne: Світлобот без графіка на сьогодні"
+ ]
 }
