@@ -14,67 +14,67 @@
    "changed": "08:00 02.01.2027"
   },
   "volyn": {
-   "checked": "15:43 02.01.2027",
+   "checked": "15:53 02.01.2027",
    "via": "own",
    "hash": "152fd250d438d2bd",
    "changed": "08:02 02.01.2027"
   },
   "dnipro": {
-   "checked": "15:47 02.01.2027",
+   "checked": "15:53 02.01.2027",
    "via": "own",
    "hash": "6198cf89b5eeb87f",
    "changed": "13:03 02.01.2027"
   },
   "poltava": {
-   "checked": "15:51 02.01.2027",
+   "checked": "15:53 02.01.2027",
    "via": "outage-data-ua",
    "hash": "f514d467ec5c081b",
    "changed": "15:43 02.01.2027"
   },
   "rivne": {
-   "checked": "15:44 02.01.2027",
+   "checked": "15:53 02.01.2027",
    "via": "own",
    "hash": "7b203e0985c7f11b",
    "changed": "08:03 02.01.2027"
   },
   "frankivsk": {
-   "checked": "15:43 02.01.2027",
+   "checked": "15:53 02.01.2027",
    "via": "OE_OUTAGE_DATA",
    "hash": "ded5df5bb8793e9b",
    "changed": "08:02 02.01.2027"
   },
   "mykolaiv": {
-   "checked": "15:44 02.01.2027",
+   "checked": "15:54 02.01.2027",
    "via": "own",
    "hash": "a0fd726a042277ec",
    "changed": "00:05 02.01.2027"
   },
   "vinnytsia": {
-   "checked": "15:44 02.01.2027",
+   "checked": "15:54 02.01.2027",
    "via": "own",
    "hash": "16af962aa4248810",
    "changed": "08:04 02.01.2027"
   },
   "zakarpattia": {
-   "checked": "15:45 02.01.2027",
+   "checked": "15:55 02.01.2027",
    "via": "own",
    "hash": "044037af75163f5e",
    "changed": "08:05 02.01.2027"
   },
   "kyivobl": {
-   "checked": "15:52 02.01.2027",
+   "checked": "15:57 02.01.2027",
    "via": "outage-data-ua",
-   "hash": "710272aff92bb028",
-   "changed": "15:52 02.01.2027"
+   "hash": "83ccd2a708c757b3",
+   "changed": "15:57 02.01.2027"
   },
   "chernivtsi": {
-   "checked": "15:46 02.01.2027",
+   "checked": "15:56 02.01.2027",
    "via": "own",
    "hash": "a2d899b656d4639e",
    "changed": "08:06 02.01.2027"
   },
   "odesa": {
-   "checked": "15:46 02.01.2027",
+   "checked": "15:56 02.01.2027",
    "via": "own",
    "hash": "88b2818ebb8dd61f",
    "changed": "08:06 02.01.2027"
@@ -122,7 +122,7 @@
    "changed": "12:55 02.01.2027"
   },
   "kyiv": {
-   "checked": "15:52 02.01.2027",
+   "checked": "15:56 02.01.2027",
    "via": "own",
    "hash": "78733230338e7195",
    "changed": "14:43 02.01.2027"
@@ -135,7 +135,7 @@
   }
  },
  "stale": [],
- "checked": "15:52 02.01.2027",
- "ts": 1798897979,
+ "checked": "15:57 02.01.2027",
+ "ts": 1798898280,
  "log": []
 }
