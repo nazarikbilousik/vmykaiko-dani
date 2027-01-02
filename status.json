@@ -14,31 +14,31 @@
    "changed": "08:00 02.01.2027"
   },
   "volyn": {
-   "checked": "12:03 02.01.2027",
+   "checked": "12:13 02.01.2027",
    "via": "own",
    "hash": "152fd250d438d2bd",
    "changed": "08:02 02.01.2027"
   },
   "dnipro": {
-   "checked": "12:12 02.01.2027",
+   "checked": "12:13 02.01.2027",
    "via": "own",
    "hash": "e1ad85f63be14d63",
    "changed": "12:01 02.01.2027"
   },
   "poltava": {
-   "checked": "12:03 02.01.2027",
+   "checked": "12:13 02.01.2027",
    "via": "outage-data-ua",
    "hash": "c700e635ac5558d9",
    "changed": "10:38 02.01.2027"
   },
   "rivne": {
-   "checked": "12:07 02.01.2027",
+   "checked": "12:13 02.01.2027",
    "via": "own",
    "hash": "7b203e0985c7f11b",
    "changed": "08:03 02.01.2027"
   },
   "frankivsk": {
-   "checked": "12:03 02.01.2027",
+   "checked": "12:13 02.01.2027",
    "via": "OE_OUTAGE_DATA",
    "hash": "ded5df5bb8793e9b",
    "changed": "08:02 02.01.2027"
@@ -92,13 +92,13 @@
    "changed": "00:07 02.01.2027"
   },
   "chernihiv": {
-   "checked": "12:08 02.01.2027",
+   "checked": "12:14 02.01.2027",
    "via": "OE_OUTAGE_DATA",
-   "hash": "f109c0e9877362b4",
-   "changed": "10:32 02.01.2027"
+   "hash": "b7e22cd52aaf0e1f",
+   "changed": "12:14 02.01.2027"
   },
   "zhytomyr": {
-   "checked": "12:12 02.01.2027",
+   "checked": "12:14 02.01.2027",
    "via": "outage-data-ua",
    "hash": "adc696b1246c160f",
    "changed": "12:12 02.01.2027"
@@ -135,7 +135,9 @@
   }
  },
  "stale": [],
- "checked": "12:13 02.01.2027",
- "ts": 1798884780,
- "log": []
+ "checked": "12:15 02.01.2027",
+ "ts": 1798884901,
+ "log": [
+  "chernihiv: outage-data-ua без графіка на сьогодні"
+ ]
 }
