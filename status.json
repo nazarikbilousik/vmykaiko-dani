@@ -26,13 +26,13 @@
    "changed": "12:24 02.01.2027"
   },
   "poltava": {
-   "checked": "12:13 02.01.2027",
+   "checked": "12:24 02.01.2027",
    "via": "outage-data-ua",
    "hash": "c700e635ac5558d9",
    "changed": "10:38 02.01.2027"
   },
   "rivne": {
-   "checked": "12:13 02.01.2027",
+   "checked": "12:24 02.01.2027",
    "via": "own",
    "hash": "7b203e0985c7f11b",
    "changed": "08:03 02.01.2027"
@@ -44,37 +44,37 @@
    "changed": "08:02 02.01.2027"
   },
   "mykolaiv": {
-   "checked": "12:15 02.01.2027",
+   "checked": "12:25 02.01.2027",
    "via": "own",
    "hash": "a0fd726a042277ec",
    "changed": "00:05 02.01.2027"
   },
   "vinnytsia": {
-   "checked": "12:15 02.01.2027",
+   "checked": "12:25 02.01.2027",
    "via": "own",
    "hash": "16af962aa4248810",
    "changed": "08:04 02.01.2027"
   },
   "zakarpattia": {
-   "checked": "12:15 02.01.2027",
+   "checked": "12:25 02.01.2027",
    "via": "own",
    "hash": "044037af75163f5e",
    "changed": "08:05 02.01.2027"
   },
   "kyivobl": {
-   "checked": "12:15 02.01.2027",
+   "checked": "12:25 02.01.2027",
    "via": "outage-data-ua",
    "hash": "91469d6dd10d0865",
    "changed": "11:34 02.01.2027"
   },
   "chernivtsi": {
-   "checked": "12:16 02.01.2027",
+   "checked": "12:26 02.01.2027",
    "via": "own",
    "hash": "a2d899b656d4639e",
    "changed": "08:06 02.01.2027"
   },
   "odesa": {
-   "checked": "12:16 02.01.2027",
+   "checked": "12:26 02.01.2027",
    "via": "own",
    "hash": "88b2818ebb8dd61f",
    "changed": "08:06 02.01.2027"
@@ -98,10 +98,10 @@
    "changed": "12:14 02.01.2027"
   },
   "zhytomyr": {
-   "checked": "12:24 02.01.2027",
+   "checked": "12:27 02.01.2027",
    "via": "outage-data-ua",
-   "hash": "adc696b1246c160f",
-   "changed": "12:12 02.01.2027"
+   "hash": "8169d54ebc3afb09",
+   "changed": "12:27 02.01.2027"
   },
   "kirovohrad": {
    "checked": "12:19 02.01.2027",
@@ -122,7 +122,7 @@
    "changed": "10:38 02.01.2027"
   },
   "kyiv": {
-   "checked": "12:24 02.01.2027",
+   "checked": "12:26 02.01.2027",
    "via": "own",
    "hash": "ed248e550177b817",
    "changed": "12:24 02.01.2027"
@@ -135,12 +135,7 @@
   }
  },
  "stale": [],
- "checked": "12:24 02.01.2027",
- "ts": 1798885472,
- "log": [
-  "frankivsk: outage-data-ua без графіка на сьогодні",
-  "dnipro: власне джерело: HTTP 403",
-  "volyn: outage-data-ua без графіка на сьогодні",
-  "volyn: Світлобот без графіка на сьогодні"
- ]
+ "checked": "12:28 02.01.2027",
+ "ts": 1798885680,
+ "log": []
 }
