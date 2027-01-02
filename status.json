@@ -2,13 +2,13 @@
  "live": true,
  "regions": {
   "cherkasy": {
-   "checked": "12:20 02.01.2027",
+   "checked": "12:30 02.01.2027",
    "via": "own",
    "hash": "e76fc784be427be5",
    "changed": "11:38 02.01.2027"
   },
   "lviv": {
-   "checked": "12:20 02.01.2027",
+   "checked": "12:30 02.01.2027",
    "via": "own",
    "hash": "4981969be2733950",
    "changed": "08:00 02.01.2027"
@@ -62,7 +62,7 @@
    "changed": "08:05 02.01.2027"
   },
   "kyivobl": {
-   "checked": "12:25 02.01.2027",
+   "checked": "12:31 02.01.2027",
    "via": "outage-data-ua",
    "hash": "91469d6dd10d0865",
    "changed": "11:34 02.01.2027"
@@ -92,25 +92,25 @@
    "changed": "00:07 02.01.2027"
   },
   "chernihiv": {
-   "checked": "12:28 02.01.2027",
+   "checked": "12:29 02.01.2027",
    "via": "OE_OUTAGE_DATA",
    "hash": "db82cbfdbd352448",
    "changed": "12:28 02.01.2027"
   },
   "zhytomyr": {
-   "checked": "12:27 02.01.2027",
+   "checked": "12:29 02.01.2027",
    "via": "outage-data-ua",
    "hash": "8169d54ebc3afb09",
    "changed": "12:27 02.01.2027"
   },
   "kirovohrad": {
-   "checked": "12:19 02.01.2027",
+   "checked": "12:30 02.01.2027",
    "via": "own",
    "hash": "c51b34413c2b98e1",
    "changed": "10:39 02.01.2027"
   },
   "zaporizhzhia": {
-   "checked": "12:19 02.01.2027",
+   "checked": "12:30 02.01.2027",
    "via": "outage-data-ua",
    "hash": "ff3898a9ad694eee",
    "changed": "10:37 02.01.2027"
@@ -122,10 +122,10 @@
    "changed": "10:38 02.01.2027"
   },
   "kyiv": {
-   "checked": "12:26 02.01.2027",
-   "via": "own",
-   "hash": "ed248e550177b817",
-   "changed": "12:24 02.01.2027"
+   "checked": "12:31 02.01.2027",
+   "via": "outage-data-ua",
+   "hash": "5169db30ff69e06e",
+   "changed": "12:31 02.01.2027"
   },
   "ternopil": {
    "checked": "12:24 02.01.2027",
@@ -135,9 +135,9 @@
   }
  },
  "stale": [],
- "checked": "12:28 02.01.2027",
- "ts": 1798885739,
+ "checked": "12:32 02.01.2027",
+ "ts": 1798885921,
  "log": [
-  "chernihiv: outage-data-ua без графіка на сьогодні"
+  "kyiv: власне джерело: HTTP 403"
  ]
 }
