@@ -14,13 +14,13 @@
    "changed": "08:00 02.01.2027"
   },
   "volyn": {
-   "checked": "07:53 02.01.2027",
+   "checked": "08:02 02.01.2027",
    "via": "own",
-   "hash": "5f1039cd2a1cfcd7",
-   "changed": "00:03 02.01.2027"
+   "hash": "152fd250d438d2bd",
+   "changed": "08:02 02.01.2027"
   },
   "dnipro": {
-   "checked": "07:57 02.01.2027",
+   "checked": "08:02 02.01.2027",
    "via": "own",
    "hash": "87f3ca013960ec4c",
    "changed": "00:02 02.01.2027"
@@ -38,10 +38,10 @@
    "changed": "00:04 02.01.2027"
   },
   "frankivsk": {
-   "checked": "07:53 02.01.2027",
+   "checked": "08:02 02.01.2027",
    "via": "OE_OUTAGE_DATA",
-   "hash": "02cd8b878f65a9b8",
-   "changed": "00:07 02.01.2027"
+   "hash": "ded5df5bb8793e9b",
+   "changed": "08:02 02.01.2027"
   },
   "mykolaiv": {
    "checked": "07:54 02.01.2027",
@@ -135,12 +135,11 @@
   }
  },
  "stale": [],
- "checked": "08:02 02.01.2027",
- "ts": 1798869725,
+ "checked": "08:03 02.01.2027",
+ "ts": 1798869783,
  "log": [
-  "ternopil: outage-data-ua без графіка на сьогодні",
-  "ternopil: OE_OUTAGE_DATA без графіка на сьогодні",
-  "ternopil: Світлобот без графіка на сьогодні",
-  "sumy: Світлобот свіжіший за outage-data-ua"
+  "volyn: outage-data-ua без графіка на сьогодні",
+  "volyn: Світлобот без графіка на сьогодні",
+  "frankivsk: outage-data-ua без графіка на сьогодні"
  ]
 }
