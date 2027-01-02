@@ -26,13 +26,13 @@
    "changed": "18:24 02.01.2027"
   },
   "poltava": {
-   "checked": "20:53 02.01.2027",
+   "checked": "21:04 02.01.2027",
    "via": "outage-data-ua",
    "hash": "45e798b63a5cfd2e",
    "changed": "16:38 02.01.2027"
   },
   "rivne": {
-   "checked": "20:53 02.01.2027",
+   "checked": "21:04 02.01.2027",
    "via": "own",
    "hash": "7b203e0985c7f11b",
    "changed": "08:03 02.01.2027"
@@ -44,25 +44,25 @@
    "changed": "08:02 02.01.2027"
   },
   "mykolaiv": {
-   "checked": "20:54 02.01.2027",
+   "checked": "21:04 02.01.2027",
    "via": "own",
    "hash": "a0fd726a042277ec",
    "changed": "00:05 02.01.2027"
   },
   "vinnytsia": {
-   "checked": "20:54 02.01.2027",
+   "checked": "21:04 02.01.2027",
    "via": "own",
    "hash": "16af962aa4248810",
    "changed": "08:04 02.01.2027"
   },
   "zakarpattia": {
-   "checked": "20:55 02.01.2027",
+   "checked": "21:05 02.01.2027",
    "via": "own",
    "hash": "044037af75163f5e",
    "changed": "08:05 02.01.2027"
   },
   "kyivobl": {
-   "checked": "20:55 02.01.2027",
+   "checked": "21:05 02.01.2027",
    "via": "outage-data-ua",
    "hash": "7968785aab5da837",
    "changed": "18:42 02.01.2027"
@@ -122,10 +122,10 @@
    "changed": "19:08 02.01.2027"
   },
   "kyiv": {
-   "checked": "21:01 02.01.2027",
+   "checked": "21:06 02.01.2027",
    "via": "own",
-   "hash": "8c5b9f386cc9af22",
-   "changed": "21:01 02.01.2027"
+   "hash": "6c3350b778789bef",
+   "changed": "21:06 02.01.2027"
   },
   "ternopil": {
    "checked": "21:01 02.01.2027",
@@ -135,7 +135,7 @@
   }
  },
  "stale": [],
- "checked": "21:03 02.01.2027",
- "ts": 1798916640,
+ "checked": "21:06 02.01.2027",
+ "ts": 1798916818,
  "log": []
 }
