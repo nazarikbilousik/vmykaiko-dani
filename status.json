@@ -68,16 +68,16 @@
    "changed": "06:57 02.01.2027"
   },
   "chernivtsi": {
-   "checked": "07:56 02.01.2027",
+   "checked": "08:06 02.01.2027",
    "via": "own",
-   "hash": "0a3def5518b2eb2b",
-   "changed": "00:01 02.01.2027"
+   "hash": "a2d899b656d4639e",
+   "changed": "08:06 02.01.2027"
   },
   "odesa": {
-   "checked": "07:56 02.01.2027",
+   "checked": "08:06 02.01.2027",
    "via": "own",
-   "hash": "3758df5b4074d6ee",
-   "changed": "00:03 02.01.2027"
+   "hash": "88b2818ebb8dd61f",
+   "changed": "08:06 02.01.2027"
   },
   "khmelnytskyi": {
    "checked": "07:57 02.01.2027",
@@ -122,7 +122,7 @@
    "changed": "00:09 02.01.2027"
   },
   "kyiv": {
-   "checked": "08:01 02.01.2027",
+   "checked": "08:06 02.01.2027",
    "via": "own",
    "hash": "40a44f41a5a4e539",
    "changed": "01:01 02.01.2027"
@@ -135,11 +135,12 @@
   }
  },
  "stale": [],
- "checked": "08:06 02.01.2027",
- "ts": 1798869963,
+ "checked": "08:07 02.01.2027",
+ "ts": 1798870026,
  "log": [
-  "zakarpattia: outage-data-ua без графіка на сьогодні",
-  "zakarpattia: OE_OUTAGE_DATA без графіка на сьогодні",
-  "zakarpattia: Світлобот без графіка на сьогодні"
+  "odesa: outage-data-ua без графіка на сьогодні",
+  "odesa: Світлобот без графіка на сьогодні",
+  "chernivtsi: outage-data-ua без графіка на сьогодні",
+  "chernivtsi: Світлобот без графіка на сьогодні"
  ]
 }
