@@ -2,13 +2,13 @@
  "live": true,
  "regions": {
   "cherkasy": {
-   "checked": "05:00 02.01.2027",
+   "checked": "05:10 02.01.2027",
    "via": "own",
    "hash": "b8dd66be03bbbcb7",
    "changed": "00:06 02.01.2027"
   },
   "lviv": {
-   "checked": "05:00 02.01.2027",
+   "checked": "05:10 02.01.2027",
    "via": "own",
    "hash": "0d5f109431656cc3",
    "changed": "00:01 02.01.2027"
@@ -26,10 +26,10 @@
    "changed": "00:02 02.01.2027"
   },
   "poltava": {
-   "checked": "05:08 02.01.2027",
+   "checked": "05:11 02.01.2027",
    "via": "outage-data-ua",
-   "hash": "044960dc504737a7",
-   "changed": "05:08 02.01.2027"
+   "hash": "4f00fa40a0ba958d",
+   "changed": "05:11 02.01.2027"
   },
   "rivne": {
    "checked": "05:04 02.01.2027",
@@ -92,25 +92,25 @@
    "changed": "00:07 02.01.2027"
   },
   "chernihiv": {
-   "checked": "04:58 02.01.2027",
+   "checked": "05:09 02.01.2027",
    "via": "OE_OUTAGE_DATA",
    "hash": "7da96ee89fb189d2",
    "changed": "00:11 02.01.2027"
   },
   "zhytomyr": {
-   "checked": "05:04 02.01.2027",
+   "checked": "05:09 02.01.2027",
    "via": "outage-data-ua",
    "hash": "67534e096770ce25",
    "changed": "05:04 02.01.2027"
   },
   "kirovohrad": {
-   "checked": "04:59 02.01.2027",
+   "checked": "05:09 02.01.2027",
    "via": "own",
    "hash": "dffd78892157a227",
    "changed": "00:06 02.01.2027"
   },
   "zaporizhzhia": {
-   "checked": "04:59 02.01.2027",
+   "checked": "05:09 02.01.2027",
    "via": "outage-data-ua",
    "hash": "e0c2cfb060b75ba2",
    "changed": "03:27 02.01.2027"
@@ -135,7 +135,7 @@
   }
  },
  "stale": [],
- "checked": "05:08 02.01.2027",
- "ts": 1798859340,
+ "checked": "05:11 02.01.2027",
+ "ts": 1798859520,
  "log": []
 }
