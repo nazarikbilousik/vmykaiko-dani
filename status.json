@@ -14,22 +14,22 @@
    "changed": "08:00 02.01.2027"
   },
   "volyn": {
-   "checked": "15:32 02.01.2027",
+   "checked": "15:43 02.01.2027",
    "via": "own",
    "hash": "152fd250d438d2bd",
    "changed": "08:02 02.01.2027"
   },
   "dnipro": {
-   "checked": "15:38 02.01.2027",
+   "checked": "15:43 02.01.2027",
    "via": "own",
    "hash": "6198cf89b5eeb87f",
    "changed": "13:03 02.01.2027"
   },
   "poltava": {
-   "checked": "15:37 02.01.2027",
+   "checked": "15:43 02.01.2027",
    "via": "outage-data-ua",
-   "hash": "79d1de130033d7f4",
-   "changed": "15:37 02.01.2027"
+   "hash": "f514d467ec5c081b",
+   "changed": "15:43 02.01.2027"
   },
   "rivne": {
    "checked": "15:34 02.01.2027",
@@ -38,7 +38,7 @@
    "changed": "08:03 02.01.2027"
   },
   "frankivsk": {
-   "checked": "15:32 02.01.2027",
+   "checked": "15:43 02.01.2027",
    "via": "OE_OUTAGE_DATA",
    "hash": "ded5df5bb8793e9b",
    "changed": "08:02 02.01.2027"
@@ -136,6 +136,6 @@
  },
  "stale": [],
  "checked": "15:43 02.01.2027",
- "ts": 1798897381,
+ "ts": 1798897440,
  "log": []
 }
