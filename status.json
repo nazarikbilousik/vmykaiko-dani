@@ -20,7 +20,7 @@
    "changed": "08:02 02.01.2027"
   },
   "dnipro": {
-   "checked": "10:33 02.01.2027",
+   "checked": "10:38 02.01.2027",
    "via": "own",
    "hash": "87f3ca013960ec4c",
    "changed": "00:02 02.01.2027"
@@ -80,34 +80,34 @@
    "changed": "08:06 02.01.2027"
   },
   "khmelnytskyi": {
-   "checked": "10:27 02.01.2027",
+   "checked": "10:38 02.01.2027",
    "via": "own",
    "hash": "6ab6008da726375a",
    "changed": "08:07 02.01.2027"
   },
   "kharkiv": {
-   "checked": "10:27 02.01.2027",
+   "checked": "10:38 02.01.2027",
    "via": "OE_OUTAGE_DATA",
    "hash": "00e027173b8e48ac",
    "changed": "00:07 02.01.2027"
   },
   "chernihiv": {
-   "checked": "10:32 02.01.2027",
+   "checked": "10:38 02.01.2027",
    "via": "OE_OUTAGE_DATA",
    "hash": "f109c0e9877362b4",
    "changed": "10:32 02.01.2027"
   },
   "zhytomyr": {
-   "checked": "10:35 02.01.2027",
+   "checked": "10:38 02.01.2027",
    "via": "outage-data-ua",
    "hash": "6d323e100557d192",
    "changed": "10:35 02.01.2027"
   },
   "kirovohrad": {
-   "checked": "10:37 02.01.2027",
-   "via": "outage-data-ua",
-   "hash": "57b29fb4d00fe45c",
-   "changed": "10:37 02.01.2027"
+   "checked": "10:39 02.01.2027",
+   "via": "own",
+   "hash": "c51b34413c2b98e1",
+   "changed": "10:39 02.01.2027"
   },
   "zaporizhzhia": {
    "checked": "10:37 02.01.2027",
@@ -135,7 +135,7 @@
   }
  },
  "stale": [],
- "checked": "10:38 02.01.2027",
- "ts": 1798879084,
+ "checked": "10:39 02.01.2027",
+ "ts": 1798879198,
  "log": []
 }
