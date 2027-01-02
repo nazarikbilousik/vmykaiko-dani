@@ -92,10 +92,10 @@
    "changed": "00:07 02.01.2027"
   },
   "chernihiv": {
-   "checked": "09:59 02.01.2027",
+   "checked": "10:02 02.01.2027",
    "via": "OE_OUTAGE_DATA",
-   "hash": "7da96ee89fb189d2",
-   "changed": "09:58 02.01.2027"
+   "hash": "5200bb792c58bb6e",
+   "changed": "10:02 02.01.2027"
   },
   "zhytomyr": {
    "checked": "10:01 02.01.2027",
@@ -116,19 +116,19 @@
    "changed": "07:52 02.01.2027"
   },
   "sumy": {
-   "checked": "09:52 02.01.2027",
+   "checked": "10:02 02.01.2027",
    "via": "outage-data-ua",
    "hash": "f94b1ff59c19d5bf",
    "changed": "09:12 02.01.2027"
   },
   "kyiv": {
-   "checked": "10:01 02.01.2027",
+   "checked": "10:02 02.01.2027",
    "via": "own",
    "hash": "f337468ba08f4841",
    "changed": "09:46 02.01.2027"
   },
   "ternopil": {
-   "checked": "09:52 02.01.2027",
+   "checked": "10:02 02.01.2027",
    "via": "own",
    "hash": "6ec71c26d3c92c46",
    "changed": "08:01 02.01.2027"
@@ -136,8 +136,8 @@
  },
  "stale": [],
  "checked": "10:02 02.01.2027",
- "ts": 1798876925,
+ "ts": 1798876978,
  "log": [
-  "zhytomyr: Світлобот свіжіший за outage-data-ua"
+  "chernihiv: outage-data-ua без графіка на сьогодні"
  ]
 }
