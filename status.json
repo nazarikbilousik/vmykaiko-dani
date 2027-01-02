@@ -14,16 +14,16 @@
    "changed": "08:00 02.01.2027"
   },
   "volyn": {
-   "checked": "12:13 02.01.2027",
+   "checked": "12:24 02.01.2027",
    "via": "own",
    "hash": "152fd250d438d2bd",
    "changed": "08:02 02.01.2027"
   },
   "dnipro": {
-   "checked": "12:21 02.01.2027",
-   "via": "own",
-   "hash": "e1ad85f63be14d63",
-   "changed": "12:01 02.01.2027"
+   "checked": "12:24 02.01.2027",
+   "via": "outage-data-ua",
+   "hash": "66f0a75957adc5ef",
+   "changed": "12:24 02.01.2027"
   },
   "poltava": {
    "checked": "12:13 02.01.2027",
@@ -38,7 +38,7 @@
    "changed": "08:03 02.01.2027"
   },
   "frankivsk": {
-   "checked": "12:13 02.01.2027",
+   "checked": "12:24 02.01.2027",
    "via": "OE_OUTAGE_DATA",
    "hash": "ded5df5bb8793e9b",
    "changed": "08:02 02.01.2027"
@@ -116,7 +116,7 @@
    "changed": "10:37 02.01.2027"
   },
   "sumy": {
-   "checked": "12:11 02.01.2027",
+   "checked": "12:24 02.01.2027",
    "via": "outage-data-ua",
    "hash": "882b552c0852c022",
    "changed": "10:38 02.01.2027"
@@ -128,7 +128,7 @@
    "changed": "12:24 02.01.2027"
   },
   "ternopil": {
-   "checked": "12:11 02.01.2027",
+   "checked": "12:24 02.01.2027",
    "via": "own",
    "hash": "6ec71c26d3c92c46",
    "changed": "08:01 02.01.2027"
@@ -136,6 +136,11 @@
  },
  "stale": [],
  "checked": "12:24 02.01.2027",
- "ts": 1798885454,
- "log": []
+ "ts": 1798885472,
+ "log": [
+  "frankivsk: outage-data-ua без графіка на сьогодні",
+  "dnipro: власне джерело: HTTP 403",
+  "volyn: outage-data-ua без графіка на сьогодні",
+  "volyn: Світлобот без графіка на сьогодні"
+ ]
 }
