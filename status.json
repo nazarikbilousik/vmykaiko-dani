@@ -2,140 +2,144 @@
  "live": true,
  "regions": {
   "cherkasy": {
-   "checked": "18:00 02.01.2027",
+   "checked": "18:10 02.01.2027",
    "via": "own",
    "hash": "e76fc784be427be5",
    "changed": "11:38 02.01.2027"
   },
   "lviv": {
-   "checked": "18:00 02.01.2027",
+   "checked": "18:10 02.01.2027",
    "via": "own",
    "hash": "4981969be2733950",
    "changed": "08:00 02.01.2027"
   },
   "volyn": {
-   "checked": "17:52 02.01.2027",
+   "checked": "18:12 02.01.2027",
    "via": "own",
    "hash": "152fd250d438d2bd",
    "changed": "08:02 02.01.2027"
   },
   "dnipro": {
-   "checked": "17:57 02.01.2027",
+   "checked": "18:17 02.01.2027",
    "via": "own",
-   "hash": "6198cf89b5eeb87f",
-   "changed": "13:03 02.01.2027"
+   "hash": "ee6842679da04222",
+   "changed": "18:17 02.01.2027"
   },
   "poltava": {
-   "checked": "17:53 02.01.2027",
+   "checked": "18:13 02.01.2027",
    "via": "outage-data-ua",
    "hash": "45e798b63a5cfd2e",
    "changed": "16:38 02.01.2027"
   },
   "rivne": {
-   "checked": "17:53 02.01.2027",
+   "checked": "18:13 02.01.2027",
    "via": "own",
    "hash": "7b203e0985c7f11b",
    "changed": "08:03 02.01.2027"
   },
   "frankivsk": {
-   "checked": "17:52 02.01.2027",
+   "checked": "18:12 02.01.2027",
    "via": "OE_OUTAGE_DATA",
    "hash": "ded5df5bb8793e9b",
    "changed": "08:02 02.01.2027"
   },
   "mykolaiv": {
-   "checked": "17:54 02.01.2027",
+   "checked": "18:14 02.01.2027",
    "via": "own",
    "hash": "a0fd726a042277ec",
    "changed": "00:05 02.01.2027"
   },
   "vinnytsia": {
-   "checked": "17:54 02.01.2027",
+   "checked": "18:14 02.01.2027",
    "via": "own",
    "hash": "16af962aa4248810",
    "changed": "08:04 02.01.2027"
   },
   "zakarpattia": {
-   "checked": "17:55 02.01.2027",
+   "checked": "18:15 02.01.2027",
    "via": "own",
    "hash": "044037af75163f5e",
    "changed": "08:05 02.01.2027"
   },
   "kyivobl": {
-   "checked": "17:55 02.01.2027",
+   "checked": "18:15 02.01.2027",
    "via": "outage-data-ua",
    "hash": "2e45347dbec74d52",
    "changed": "16:27 02.01.2027"
   },
   "chernivtsi": {
-   "checked": "17:56 02.01.2027",
+   "checked": "18:16 02.01.2027",
    "via": "own",
    "hash": "a2d899b656d4639e",
    "changed": "08:06 02.01.2027"
   },
   "odesa": {
-   "checked": "17:56 02.01.2027",
+   "checked": "18:16 02.01.2027",
    "via": "own",
    "hash": "88b2818ebb8dd61f",
    "changed": "08:06 02.01.2027"
   },
   "khmelnytskyi": {
-   "checked": "17:57 02.01.2027",
+   "checked": "18:17 02.01.2027",
    "via": "own",
    "hash": "6ab6008da726375a",
    "changed": "08:07 02.01.2027"
   },
   "kharkiv": {
-   "checked": "17:57 02.01.2027",
+   "checked": "18:17 02.01.2027",
    "via": "OE_OUTAGE_DATA",
    "hash": "60d89b1750c544ac",
    "changed": "13:03 02.01.2027"
   },
   "chernihiv": {
-   "checked": "17:58 02.01.2027",
+   "checked": "18:08 02.01.2027",
    "via": "OE_OUTAGE_DATA",
    "hash": "af6cfa1a243f532d",
    "changed": "13:46 02.01.2027"
   },
   "zhytomyr": {
-   "checked": "18:02 02.01.2027",
+   "checked": "18:15 02.01.2027",
    "via": "outage-data-ua",
    "hash": "80d7fd89d43df49f",
    "changed": "18:02 02.01.2027"
   },
   "kirovohrad": {
-   "checked": "17:59 02.01.2027",
+   "checked": "18:09 02.01.2027",
    "via": "own",
    "hash": "c51b34413c2b98e1",
    "changed": "10:39 02.01.2027"
   },
   "zaporizhzhia": {
-   "checked": "17:59 02.01.2027",
+   "checked": "18:09 02.01.2027",
    "via": "outage-data-ua",
    "hash": "fb73c049ead102ed",
    "changed": "17:02 02.01.2027"
   },
   "sumy": {
-   "checked": "18:01 02.01.2027",
+   "checked": "18:12 02.01.2027",
    "via": "Світлобот",
    "hash": "e612966b13a57930",
    "changed": "16:51 02.01.2027"
   },
   "kyiv": {
-   "checked": "18:01 02.01.2027",
+   "checked": "18:16 02.01.2027",
    "via": "own",
    "hash": "78733230338e7195",
    "changed": "14:43 02.01.2027"
   },
   "ternopil": {
-   "checked": "18:01 02.01.2027",
+   "checked": "18:12 02.01.2027",
    "via": "own",
    "hash": "6ec71c26d3c92c46",
    "changed": "08:01 02.01.2027"
   }
  },
  "stale": [],
- "checked": "18:02 02.01.2027",
- "ts": 1798905779,
- "log": []
+ "checked": "18:18 02.01.2027",
+ "ts": 1798906685,
+ "log": [
+  "khmelnytskyi: outage-data-ua без графіка на сьогодні",
+  "khmelnytskyi: OE_OUTAGE_DATA без графіка на сьогодні",
+  "khmelnytskyi: Світлобот без графіка на сьогодні"
+ ]
 }
