@@ -2,13 +2,13 @@
  "live": true,
  "regions": {
   "cherkasy": {
-   "checked": "09:50 02.01.2027",
+   "checked": "10:00 02.01.2027",
    "via": "own",
    "hash": "7f1f41216cbd8d70",
    "changed": "09:21 02.01.2027"
   },
   "lviv": {
-   "checked": "09:50 02.01.2027",
+   "checked": "10:00 02.01.2027",
    "via": "own",
    "hash": "4981969be2733950",
    "changed": "08:00 02.01.2027"
@@ -92,25 +92,25 @@
    "changed": "00:07 02.01.2027"
   },
   "chernihiv": {
-   "checked": "09:58 02.01.2027",
+   "checked": "09:59 02.01.2027",
    "via": "OE_OUTAGE_DATA",
    "hash": "7da96ee89fb189d2",
    "changed": "09:58 02.01.2027"
   },
   "zhytomyr": {
-   "checked": "09:59 02.01.2027",
-   "via": "outage-data-ua",
-   "hash": "5e46eeacf55400e8",
-   "changed": "09:59 02.01.2027"
+   "checked": "10:01 02.01.2027",
+   "via": "Світлобот",
+   "hash": "0c037560aa62ae21",
+   "changed": "10:01 02.01.2027"
   },
   "kirovohrad": {
-   "checked": "09:49 02.01.2027",
+   "checked": "09:59 02.01.2027",
    "via": "own",
    "hash": "67de30844f150eca",
    "changed": "07:18 02.01.2027"
   },
   "zaporizhzhia": {
-   "checked": "09:49 02.01.2027",
+   "checked": "09:59 02.01.2027",
    "via": "outage-data-ua",
    "hash": "51d872688b7b11b0",
    "changed": "07:52 02.01.2027"
@@ -122,7 +122,7 @@
    "changed": "09:12 02.01.2027"
   },
   "kyiv": {
-   "checked": "09:58 02.01.2027",
+   "checked": "10:01 02.01.2027",
    "via": "own",
    "hash": "f337468ba08f4841",
    "changed": "09:46 02.01.2027"
@@ -135,9 +135,9 @@
   }
  },
  "stale": [],
- "checked": "09:59 02.01.2027",
- "ts": 1798876745,
+ "checked": "10:02 02.01.2027",
+ "ts": 1798876925,
  "log": [
-  "chernihiv: outage-data-ua без графіка на сьогодні"
+  "zhytomyr: Світлобот свіжіший за outage-data-ua"
  ]
 }
