@@ -14,13 +14,13 @@
    "changed": "08:00 02.01.2027"
   },
   "volyn": {
-   "checked": "08:53 02.01.2027",
+   "checked": "09:02 02.01.2027",
    "via": "own",
    "hash": "152fd250d438d2bd",
    "changed": "08:02 02.01.2027"
   },
   "dnipro": {
-   "checked": "08:57 02.01.2027",
+   "checked": "09:02 02.01.2027",
    "via": "own",
    "hash": "87f3ca013960ec4c",
    "changed": "00:02 02.01.2027"
@@ -32,13 +32,13 @@
    "changed": "08:55 02.01.2027"
   },
   "rivne": {
-   "checked": "08:53 02.01.2027",
+   "checked": "09:04 02.01.2027",
    "via": "own",
    "hash": "7b203e0985c7f11b",
    "changed": "08:03 02.01.2027"
   },
   "frankivsk": {
-   "checked": "08:53 02.01.2027",
+   "checked": "09:02 02.01.2027",
    "via": "OE_OUTAGE_DATA",
    "hash": "ded5df5bb8793e9b",
    "changed": "08:02 02.01.2027"
@@ -62,10 +62,10 @@
    "changed": "08:05 02.01.2027"
   },
   "kyivobl": {
-   "checked": "09:01 02.01.2027",
+   "checked": "09:03 02.01.2027",
    "via": "outage-data-ua",
-   "hash": "e8233f2723d4c231",
-   "changed": "08:48 02.01.2027"
+   "hash": "455764f1208b249b",
+   "changed": "09:03 02.01.2027"
   },
   "chernivtsi": {
    "checked": "08:56 02.01.2027",
@@ -92,7 +92,7 @@
    "changed": "00:07 02.01.2027"
   },
   "chernihiv": {
-   "checked": "08:58 02.01.2027",
+   "checked": "09:03 02.01.2027",
    "via": "OE_OUTAGE_DATA",
    "hash": "4ae27dee0c96fff6",
    "changed": "08:52 02.01.2027"
@@ -116,28 +116,32 @@
    "changed": "07:52 02.01.2027"
   },
   "sumy": {
-   "checked": "08:51 02.01.2027",
+   "checked": "09:02 02.01.2027",
    "via": "Світлобот",
    "hash": "8ae9fa08f97ac99d",
    "changed": "00:09 02.01.2027"
   },
   "kyiv": {
-   "checked": "08:56 02.01.2027",
+   "checked": "09:02 02.01.2027",
    "via": "own",
    "hash": "40a44f41a5a4e539",
    "changed": "01:01 02.01.2027"
   },
   "ternopil": {
-   "checked": "08:51 02.01.2027",
+   "checked": "09:02 02.01.2027",
    "via": "own",
    "hash": "6ec71c26d3c92c46",
    "changed": "08:01 02.01.2027"
   }
  },
  "stale": [],
- "checked": "09:02 02.01.2027",
- "ts": 1798873326,
+ "checked": "09:04 02.01.2027",
+ "ts": 1798873486,
  "log": [
-  "zhytomyr: Світлобот свіжіший за outage-data-ua"
+  "chernihiv: outage-data-ua без графіка на сьогодні",
+  "rivne: власне джерело без графіка на сьогодні",
+  "rivne: outage-data-ua без графіка на сьогодні",
+  "rivne: OE_OUTAGE_DATA без графіка на сьогодні",
+  "rivne: Світлобот без графіка на сьогодні"
  ]
 }
