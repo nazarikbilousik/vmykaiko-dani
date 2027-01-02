@@ -2,13 +2,13 @@
  "live": true,
  "regions": {
   "cherkasy": {
-   "checked": "18:10 02.01.2027",
+   "checked": "18:20 02.01.2027",
    "via": "own",
    "hash": "e76fc784be427be5",
    "changed": "11:38 02.01.2027"
   },
   "lviv": {
-   "checked": "18:10 02.01.2027",
+   "checked": "18:20 02.01.2027",
    "via": "own",
    "hash": "4981969be2733950",
    "changed": "08:00 02.01.2027"
@@ -92,54 +92,55 @@
    "changed": "13:03 02.01.2027"
   },
   "chernihiv": {
-   "checked": "18:08 02.01.2027",
+   "checked": "18:18 02.01.2027",
    "via": "OE_OUTAGE_DATA",
    "hash": "af6cfa1a243f532d",
    "changed": "13:46 02.01.2027"
   },
   "zhytomyr": {
-   "checked": "18:15 02.01.2027",
+   "checked": "18:18 02.01.2027",
    "via": "outage-data-ua",
    "hash": "80d7fd89d43df49f",
    "changed": "18:02 02.01.2027"
   },
   "kirovohrad": {
-   "checked": "18:09 02.01.2027",
+   "checked": "18:19 02.01.2027",
    "via": "own",
    "hash": "c51b34413c2b98e1",
    "changed": "10:39 02.01.2027"
   },
   "zaporizhzhia": {
-   "checked": "18:09 02.01.2027",
+   "checked": "18:19 02.01.2027",
    "via": "outage-data-ua",
    "hash": "fb73c049ead102ed",
    "changed": "17:02 02.01.2027"
   },
   "sumy": {
-   "checked": "18:12 02.01.2027",
+   "checked": "18:21 02.01.2027",
    "via": "Світлобот",
    "hash": "e612966b13a57930",
    "changed": "16:51 02.01.2027"
   },
   "kyiv": {
-   "checked": "18:16 02.01.2027",
+   "checked": "18:21 02.01.2027",
    "via": "own",
-   "hash": "78733230338e7195",
-   "changed": "14:43 02.01.2027"
+   "hash": "b9de53199e104fbc",
+   "changed": "18:21 02.01.2027"
   },
   "ternopil": {
-   "checked": "18:12 02.01.2027",
+   "checked": "18:21 02.01.2027",
    "via": "own",
    "hash": "6ec71c26d3c92c46",
    "changed": "08:01 02.01.2027"
   }
  },
  "stale": [],
- "checked": "18:18 02.01.2027",
- "ts": 1798906685,
+ "checked": "18:22 02.01.2027",
+ "ts": 1798906929,
  "log": [
-  "khmelnytskyi: outage-data-ua без графіка на сьогодні",
-  "khmelnytskyi: OE_OUTAGE_DATA без графіка на сьогодні",
-  "khmelnytskyi: Світлобот без графіка на сьогодні"
+  "sumy: Світлобот свіжіший за outage-data-ua",
+  "ternopil: outage-data-ua без графіка на сьогодні",
+  "ternopil: OE_OUTAGE_DATA без графіка на сьогодні",
+  "ternopil: Світлобот без графіка на сьогодні"
  ]
 }
